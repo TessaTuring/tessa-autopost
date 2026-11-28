@@ -98,5 +98,10 @@
     "date": "2026-11-28",
     "topic": "Photograph a handwritten family recipe card, have AI type it up, modernize and scale it, then flag what to double-check",
     "cover_mood": "kitchen"
+  },
+  {
+    "date": "2026-11-29",
+    "topic": "Screenshot a suspicious delivery text, ask AI to point out the warning signs, then check with the company directly using its official contact details",
+    "cover_mood": "phone"
   }
 ]

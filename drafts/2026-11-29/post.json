@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-29",
+  "topic": "Screenshot a suspicious delivery text, ask AI to point out the warning signs, then check with the company directly using its official contact details",
+  "pillar": "Staying safe and confident with AI (suspicious messages, privacy, double-checking answers)",
+  "cover_mood": "phone",
+  "caption": "That \"your parcel is on hold\" text? Pause before you tap. 📦\n\nTake a screenshot and upload it to ChatGPT, Claude, Gemini or Meta AI.\nAsk it to point out the warning signs in plain English.\nThen ask how to check with the company directly, without using any link or number from the message.\nThe final word always comes from the company: use the number on your card or its official website.\n\nSave this so it is ready the next time an odd text pops up. 🔖\nMy free guide, 10 AI Shortcuts, is waiting for you at the link in bio.\n\n#scamawareness #onlinesafety #aiforbeginners #chatgpttips #techhelp",
+  "images": [
+    "drafts/2026-11-29/01.jpg",
+    "drafts/2026-11-29/02.jpg",
+    "drafts/2026-11-29/03.jpg",
+    "drafts/2026-11-29/04.jpg",
+    "drafts/2026-11-29/05.jpg",
+    "drafts/2026-11-29/06.jpg",
+    "drafts/2026-11-29/07.jpg"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Odd delivery text? Get a second opinion first",
+      "subtitle": "A screenshot check before you tap anything"
+    },
+    {
+      "type": "text",
+      "kicker": "The setup",
+      "title": "Parcel season brings odd texts",
+      "body": "Lots of us are waiting on deliveries this week. A text says your package is held and asks you to tap a link to pay a small fee. Before you tap anything, take a screenshot.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "Step 1",
+      "title": "Screenshot it, then upload it",
+      "body": "Open ChatGPT, Claude, Gemini or Meta AI. Tap the plus or paperclip icon and pick your screenshot. Crop out your name, address or any account numbers first.",
+      "prompt": ""
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 2",
+      "title": "Ask it to point out the warning signs",
+      "body": "Copy this, fill in the brackets, and send it with your screenshot.",
+      "prompt": "I got this text and I have not tapped the link. Point out any warning signs, like urgent wording, odd web addresses or requests for payment. Explain each one in plain English. I am expecting a parcel from [store or delivery company]."
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 3",
+      "title": "Ask how to check it safely",
+      "body": "AI is only a second opinion. The real answer comes from the company, using the number on your card or its official website.",
+      "prompt": "Without using any link or phone number in this message, how can I check whether [company name] really sent it? Tell me where to find their official contact details and what to ask when I call."
+    },
+    {
+      "type": "text",
+      "kicker": "Good to know",
+      "title": "Keep these out of the chat",
+      "body": "Never type passwords, card numbers or ID numbers into an AI chat. If a text asks you for any of them, call the company using the number on your card or its official website.",
+      "prompt": ""
+    },
+    {
+      "type": "cta",
+      "kicker": "Keep it handy",
+      "title": "Save this for the next odd text",
+      "body": "Save this post so the steps are close by. For more easy tricks, grab my free guide, 10 AI Shortcuts, with the link in bio.",
+      "prompt": ""
+    }
+  ]
+}
