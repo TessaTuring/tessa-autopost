@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-30",
+  "topic": "Thank-you notes after the holiday: tap the microphone, talk about what you enjoyed, and get a short warm note for a text, a card or an email",
+  "pillar": "Email, texts and staying in touch (replies, family group chats, thank-you notes)",
+  "cover_mood": "kitchen",
+  "caption": "Thank-you notes piling up after the holiday? 💌\nTap the microphone in ChatGPT, Claude, Gemini or Meta AI and just talk about what you enjoyed.\nThe AI shapes your words into a short, warm note that still sounds like you.\nAsk for three versions: a quick text, a small card and an email.\nRead it aloud once, fix any word that feels off, and send.\n📌 Save this so it's ready after your next visit or gift.\nThe free guide, 10 AI Shortcuts, is waiting through the link in bio.\n\n#thankyounotes #stayingintouch #aiforbeginners #chatgpttips #plainenglishai",
+  "images": [
+    "drafts/2026-11-30/01.jpg",
+    "drafts/2026-11-30/02.jpg",
+    "drafts/2026-11-30/03.jpg",
+    "drafts/2026-11-30/04.jpg",
+    "drafts/2026-11-30/05.jpg",
+    "drafts/2026-11-30/06.jpg",
+    "drafts/2026-11-30/07.jpg"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Say your thank-you out loud, send it in minutes",
+      "subtitle": "Use the microphone for warm notes"
+    },
+    {
+      "type": "text",
+      "kicker": "The blank card",
+      "title": "You know what you loved. The words feel stuck.",
+      "body": "After a holiday visit, a thank-you note can sit on the list for weeks. Talking about it out loud is often much easier than writing it. AI can shape what you say into a tidy note.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "Step 1",
+      "title": "Tap the microphone and talk",
+      "body": "Open ChatGPT, Claude, Gemini or Meta AI. Tap the small microphone icon next to the typing box and speak. Pauses and rambling are fine. It will type out what you say.",
+      "prompt": ""
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 2: say or paste this, then ramble",
+      "title": "Turn your chat into a warm note",
+      "body": "After the prompt, talk for a minute about the visit: the food, a funny moment, how it felt to be there.",
+      "prompt": "I want to thank [name] for [the holiday dinner or visit]. I am going to talk about what I enjoyed. Turn it into a warm thank-you of about 4 sentences in simple, everyday words. Mention [one specific detail]. Keep it sounding like me."
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 3",
+      "title": "Get a version for every way you send it",
+      "body": "One ask gives you a quick text, a card that fits, and an email for the relative who prefers that.",
+      "prompt": "Now give me three versions of that note: a 2-line text message, a handwritten card short enough for a small card, and a slightly longer email. Keep the same details in each, and do not add anything I did not mention."
+    },
+    {
+      "type": "text",
+      "kicker": "Before you send",
+      "title": "Read it aloud once and make it yours",
+      "body": "Swap any word you would never say. Check names and spellings. Add one real memory if it feels thin. Keep addresses and phone numbers out of the chat; add those yourself.",
+      "prompt": ""
+    },
+    {
+      "type": "cta",
+      "kicker": "Keep this handy",
+      "title": "Save this for your next thank-you",
+      "body": "Save the post so the prompts are ready after any visit or gift. For more simple tricks, grab the free guide, 10 AI Shortcuts, through the link in bio.",
+      "prompt": ""
+    }
+  ]
+}
