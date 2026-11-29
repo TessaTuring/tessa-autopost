@@ -133,5 +133,20 @@
     "date": "2026-11-28",
     "topic": "Evening question: who in the family everyone hands their phone to when something stops working, over Thanksgiving weekend",
     "source": "claude-pm"
+  },
+  {
+    "date": "2026-11-29",
+    "topic": "A second opinion on a strange text",
+    "source": "library"
+  },
+  {
+    "date": "2026-11-29",
+    "topic": "Screenshot your phone's location permissions list and have AI explain which apps might only need location while in use, with the taps to change one",
+    "source": "claude-am"
+  },
+  {
+    "date": "2026-11-29",
+    "topic": "Evening question: the strangest holiday shopping message that made you stop and wonder if it was real",
+    "source": "claude-pm"
   }
 ]

@@ -1,0 +1,7 @@
+{
+  "date": "2026-11-29",
+  "slot": "am",
+  "topic": "Screenshot your phone's location permissions list and have AI explain which apps might only need location while in use, with the taps to change one",
+  "text": "Your phone keeps a list of apps allowed to see your location (iPhone: Settings, Privacy & Security, Location Services). Screenshot it, tap the plus in ChatGPT, and add this:\n\nFor each app in this screenshot, tell me why it might want my location and whether \"While Using\" would be enough. Then give me the taps to change one on my [phone model].\n\nChanges are easy to undo if an app stops working.\n\nWhich app would surprise you most on that list?",
+  "source": "claude"
+}
