@@ -148,5 +148,20 @@
     "date": "2026-11-29",
     "topic": "Evening question: the strangest holiday shopping message that made you stop and wonder if it was real",
     "source": "claude-pm"
+  },
+  {
+    "date": "2026-11-30",
+    "topic": "Every question answered",
+    "source": "library"
+  },
+  {
+    "date": "2026-11-30",
+    "topic": "Grading a touchy family text against a kind, clear standard the AI writes first, flagging lines that could sound like blame",
+    "source": "claude-am"
+  },
+  {
+    "date": "2026-11-30",
+    "topic": "Evening question: the message you've been meaning to answer since the holiday weekend, like a long email from an old friend or a muted group chat",
+    "source": "claude-pm"
   }
 ]
