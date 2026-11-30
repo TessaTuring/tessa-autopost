@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-01",
+  "topic": "Find Meta AI inside WhatsApp and have it walk you through any phone setting one step at a time, sending a screenshot when you get stuck",
+  "pillar": "Getting started with AI (where to find it, how to ask, the AI already on your phone)",
+  "cover_mood": "phone",
+  "caption": "You may already have a patient tech helper on your phone 📱\n\nMeta AI lives inside WhatsApp. Look for the round blue and purple circle near your chats.\nAsk it to give you one step at a time and wait until you type done.\nStuck on a screen? Send a screenshot and ask what to tap next.\nKeep passwords, PINs and account numbers out of the chat.\n\nSave this for the next time a setting has you puzzled 💾\nWant more simple ones? The free guide, 10 AI Shortcuts, is waiting at the link in bio.\n\n#aiforbeginners #whatsapptips #metaai #techhelp #plainenglishai",
+  "images": [
+    "drafts/2026-12-01/01.jpg",
+    "drafts/2026-12-01/02.jpg",
+    "drafts/2026-12-01/03.jpg",
+    "drafts/2026-12-01/04.jpg",
+    "drafts/2026-12-01/05.jpg",
+    "drafts/2026-12-01/06.jpg",
+    "drafts/2026-12-01/07.jpg"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "The free AI already inside your WhatsApp",
+      "subtitle": "Have it teach you one step at a time"
+    },
+    {
+      "type": "text",
+      "kicker": "Where to find it",
+      "title": "Meta AI is already in WhatsApp",
+      "body": "Open WhatsApp and look for the round blue and purple circle near your list of chats. Tap it and a new chat opens, ready for your question. ChatGPT, Claude and Gemini work the same way.",
+      "prompt": ""
+    },
+    {
+      "type": "prompt",
+      "kicker": "Copy this",
+      "title": "Ask for one step, then a pause",
+      "body": "Fill in your phone type and the thing you want to do. The AI hands you one small step, then waits for you.",
+      "prompt": "I am new to this and using a [iPhone or Android phone]. Walk me through how to [make the text on my screen bigger]. Give me only step 1, then wait until I type done before giving step 2. Use plain words and describe what each button looks like."
+    },
+    {
+      "type": "text",
+      "kicker": "If you get stuck",
+      "title": "Send it a screenshot of your screen",
+      "body": "Take a screenshot, then tap the plus or photo icon in the chat to add it. Type: This is what I see. What do I tap next? It can read the screen and point you to the right spot.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "Good first tries",
+      "title": "Easy things to practice on",
+      "body": "Turn on captions for videos. Make the ringtone louder. Share a photo album with family. Add a contact to your favorites. Set a daily reminder for something you take or do.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "Keep it safe",
+      "title": "What to keep out of the chat",
+      "body": "Keep passwords, PINs, account numbers and ID numbers out of any AI chat. If a step asks for a code someone sent you, pause and check with the company using its official website.",
+      "prompt": ""
+    },
+    {
+      "type": "cta",
+      "kicker": "Save this one",
+      "title": "Keep this for the next phone puzzle",
+      "body": "Save this post so the prompt is ready when you need it. For more easy ones, grab the free guide, 10 AI Shortcuts, with the link in bio.",
+      "prompt": ""
+    }
+  ]
+}
