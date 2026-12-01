@@ -1,0 +1,6 @@
+{
+  "date": "2026-12-01",
+  "topic": "Say it again, simpler",
+  "text": "The first answer an AI gives is only a starting point, and you can reply to it like a text. When an answer feels too technical, write back:\n\nSay that again in simpler words, with one example from everyday life. Keep it under 100 words.\n\nYou can keep going until it makes sense, and it never gets impatient. What's a topic you'd like explained this way?",
+  "source": "library"
+}
