@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-02",
+  "slot": "am",
+  "topic": "Have AI read a letter you wrote to a company as the employee who'll handle it, list what's vague or missing, then ask you for each detail one at a time",
+  "text": "Writing to the water company about a billing mix-up? Before you send it, have AI read it as the person who'll open it.\n\nRead this letter to [company] as the employee handling it. List anything vague or missing that would stop you acting on it, then ask me for each detail one at a time. [paste letter]\n\nSwap any account number for [account number] before pasting, and add it back yourself.\n\nWhich letter have you been putting off?",
+  "source": "claude"
+}

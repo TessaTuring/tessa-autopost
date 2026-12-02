@@ -178,5 +178,20 @@
     "date": "2026-12-01",
     "topic": "Evening question: how many photos are on your phone right now as December starts",
     "source": "claude-pm"
+  },
+  {
+    "date": "2026-12-02",
+    "topic": "One specific detail",
+    "source": "library"
+  },
+  {
+    "date": "2026-12-02",
+    "topic": "Have AI read a letter you wrote to a company as the employee who'll handle it, list what's vague or missing, then ask you for each detail one at a time",
+    "source": "claude-am"
+  },
+  {
+    "date": "2026-12-02",
+    "topic": "Evening question: the word or phrase on an official letter or form that has always left you puzzled",
+    "source": "claude-pm"
   }
 ]
