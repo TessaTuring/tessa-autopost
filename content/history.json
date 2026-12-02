@@ -113,5 +113,10 @@
     "date": "2026-12-01",
     "topic": "Find Meta AI inside WhatsApp and have it walk you through any phone setting one step at a time, sending a screenshot when you get stuck",
     "cover_mood": "phone"
+  },
+  {
+    "date": "2026-12-02",
+    "topic": "Photograph a blank form before filling it in, have AI list every document and detail to gather first, then explain the confusing boxes and flag what to check with the sender",
+    "cover_mood": "kitchen"
   }
 ]

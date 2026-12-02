@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-02",
+  "topic": "Photograph a blank form before filling it in, have AI list every document and detail to gather first, then explain the confusing boxes and flag what to check with the sender",
+  "pillar": "Letters, forms and paperwork made plain (general help only, never legal or financial advice)",
+  "cover_mood": "kitchen",
+  "caption": "That long form on the kitchen table? Do this before you fill in a single box. 📝\n\nTake a photo of each page while it is still blank.\nAsk ChatGPT, Claude or Gemini to list every document and detail you will need to gather first.\nThen ask it to explain the confusing boxes and flag what to check with the sender.\nYour account and ID numbers stay on paper, where they belong.\n\nSave this for the next envelope that arrives. 📌\nMy free guide, 10 AI Shortcuts, is in the link in bio.\nAnd if you would like to practise step by step, the AI Made Simple 7-day guided workbook is linked there too.\n\n#aiforbeginners #paperworkhelp #plainenglish #chatgpttips #lifeadmin",
+  "images": [
+    "drafts/2026-12-02/01.jpg",
+    "drafts/2026-12-02/02.jpg",
+    "drafts/2026-12-02/03.jpg",
+    "drafts/2026-12-02/04.jpg",
+    "drafts/2026-12-02/05.jpg",
+    "drafts/2026-12-02/06.jpg",
+    "drafts/2026-12-02/07.jpg"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Before you fill in that long form, do this",
+      "subtitle": "Snap it blank, get your checklist first"
+    },
+    {
+      "type": "text",
+      "kicker": "Sound familiar?",
+      "title": "The form that stalls halfway through",
+      "body": "A long form arrives: a benefits renewal, an insurance claim, a care home application. You get to page two, hit a confusing box, and go hunting through drawers for paperwork.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "Step 1",
+      "title": "Take a photo of the form while it is still blank",
+      "body": "Open ChatGPT, Claude or Gemini. Tap the plus or paperclip icon next to the message box to add a photo. Snap every page before you write on it, so no personal details end up in the chat.",
+      "prompt": ""
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 2",
+      "title": "Get your gather-it-first list",
+      "body": "Send this with your photos. You will get a checklist to work through before you pick up a pen.",
+      "prompt": "These are photos of a blank form for [what the form is for]. Before I start, list every document and piece of information I will need to gather, grouped by where I would likely find it at home. Keep it short and in plain English."
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 3",
+      "title": "Ask about the confusing boxes",
+      "body": "Send this next, in the same chat. Mention the box that puzzles you most.",
+      "prompt": "Now go through the form section by section. Explain in plain English any question that could be confusing, especially [box or section that confuses you]. Then list which answers I should double-check with the organisation that sent it."
+    },
+    {
+      "type": "text",
+      "kicker": "A good habit",
+      "title": "Keep private details on paper",
+      "body": "Write account numbers, ID numbers and signatures straight onto the form. The AI only needs to see the questions. For money or legal choices on the form, ask the organisation that sent it.",
+      "prompt": ""
+    },
+    {
+      "type": "cta",
+      "kicker": "Keep this handy",
+      "title": "Save this for the next form that lands",
+      "body": "Tap save so it is ready when the next envelope arrives. For more simple tricks like this, grab my free guide, 10 AI Shortcuts, from the link in bio.",
+      "prompt": ""
+    }
+  ]
+}
