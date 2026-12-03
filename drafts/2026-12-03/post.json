@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-03",
+  "topic": "Find out why a bill went up: screenshot this month's and last month's bill, have AI compare them line by line, flag what to question, and draft a short call script",
+  "pillar": "Money and household admin (bills, budgets, subscriptions; general tips only, never financial advice)",
+  "cover_mood": "sofa",
+  "caption": "Your bill went up and the statement makes no sense? 🧾\n\nTake a photo of this month's bill and last month's, and cover your account number first.\nAsk ChatGPT, Claude or Gemini to compare them line by line and list what changed.\nThen have it flag what to question and write a short, polite script for the call.\nAlways double-check the amounts on your own bill and use the number printed on it.\n\nSave this for the next time a bill surprises you 📌\nMy free guide, 10 AI Shortcuts, is waiting in the link in bio.\n\n#householdbills #moneyadmin #aitips #chatgptforbeginners #plainenglishai",
+  "images": [
+    "drafts/2026-12-03/01.jpg",
+    "drafts/2026-12-03/02.jpg",
+    "drafts/2026-12-03/03.jpg",
+    "drafts/2026-12-03/04.jpg",
+    "drafts/2026-12-03/05.jpg",
+    "drafts/2026-12-03/06.jpg",
+    "drafts/2026-12-03/07.jpg",
+    "drafts/2026-12-03/08.jpg"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Why did my bill go up? Ask AI with 2 photos",
+      "subtitle": "Compare two bills line by line"
+    },
+    {
+      "type": "text",
+      "kicker": "The problem",
+      "title": "The bill is higher and you can't see why",
+      "body": "Phone, internet, electric and insurance bills can change quietly from month to month. Two photos and three short prompts show you which lines moved and what to ask about.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "Step 1",
+      "title": "Snap both bills, then hide the private bits",
+      "body": "Take a photo or screenshot of this month's bill and last month's. Crop out or cover your account number, address and any ID numbers before you share them.",
+      "prompt": ""
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 2",
+      "title": "Compare the two bills line by line",
+      "body": "In ChatGPT, Claude or Gemini, tap the plus button to add both photos, then paste this.",
+      "prompt": "These are two bills from [company name], one from [last month] and one from [this month]. Compare them line by line in plain English. List every charge that is new, went up, went down or disappeared, with the amounts. Then give me the total difference."
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 3",
+      "title": "Ask what is worth questioning",
+      "body": "This turns a list of numbers into a short list of things to check.",
+      "prompt": "From that comparison, which changes might be worth asking about? For each one, tell me what to look up on the company's website or ask them, such as an ended promotion, a new fee or a change in usage. Flag anything on the bills you were unsure how to read."
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 4",
+      "title": "Get a short, polite script for the call",
+      "body": "Have it ready on your screen so you feel calm and prepared when someone picks up.",
+      "prompt": "Write a short, polite script for calling [company name] about my bill. Keep it to 5 or 6 sentences. Ask what [the charge that changed] is for, when it started, and whether a lower plan or discount is available for me."
+    },
+    {
+      "type": "text",
+      "kicker": "Before you call",
+      "title": "Check the numbers yourself",
+      "body": "AI can misread a photo, so read the amounts from your own bill. Call the number printed on the bill or listed on the company's official website, and keep account numbers out of the chat.",
+      "prompt": ""
+    },
+    {
+      "type": "cta",
+      "kicker": "Save this one",
+      "title": "Save it for the next surprise bill",
+      "body": "Tap save so these prompts are here when you need them. For more simple tricks, grab my free guide, 10 AI Shortcuts, from the link in bio.",
+      "prompt": ""
+    }
+  ]
+}

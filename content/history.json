@@ -118,5 +118,10 @@
     "date": "2026-12-02",
     "topic": "Photograph a blank form before filling it in, have AI list every document and detail to gather first, then explain the confusing boxes and flag what to check with the sender",
     "cover_mood": "kitchen"
+  },
+  {
+    "date": "2026-12-03",
+    "topic": "Find out why a bill went up: screenshot this month's and last month's bill, have AI compare them line by line, flag what to question, and draft a short call script",
+    "cover_mood": "sofa"
   }
 ]
