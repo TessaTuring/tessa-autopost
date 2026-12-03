@@ -193,5 +193,20 @@
     "date": "2026-12-02",
     "topic": "Evening question: the word or phrase on an official letter or form that has always left you puzzled",
     "source": "claude-pm"
+  },
+  {
+    "date": "2026-12-03",
+    "topic": "Spoils first",
+    "source": "library"
+  },
+  {
+    "date": "2026-12-03",
+    "topic": "Photograph the top of each December bill and have AI make an .ics calendar file with every due date and a reminder a few days before",
+    "source": "claude-am"
+  },
+  {
+    "date": "2026-12-03",
+    "topic": "Evening question: when a December bill arrives, do you write a check and mail it, or pay online or in an app",
+    "source": "claude-pm"
   }
 ]

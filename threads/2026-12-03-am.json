@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-03",
+  "slot": "am",
+  "topic": "Photograph the top of each December bill and have AI make an .ics calendar file with every due date and a reminder a few days before",
+  "text": "Snap the top of each December bill, account numbers covered, and upload the photos with the plus or paperclip button.\n\nList the company, amount and due date on each bill. Then make an .ics calendar file with each one on its due date and a reminder [3] days before.\n\nCheck the list it reads back, then open the file to add the dates to your calendar. ChatGPT and Claude can both make it.\n\nWhich bill do you usually pay at the last minute?",
+  "source": "claude"
+}
