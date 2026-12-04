@@ -208,5 +208,20 @@
     "date": "2026-12-03",
     "topic": "Evening question: when a December bill arrives, do you write a check and mail it, or pay online or in an app",
     "source": "claude-pm"
+  },
+  {
+    "date": "2026-12-04",
+    "topic": "One step, then next",
+    "source": "library"
+  },
+  {
+    "date": "2026-12-04",
+    "topic": "Photograph your TV remote and have AI explain each button in plain English, most useful first, and say which ones you can ignore",
+    "source": "claude-am"
+  },
+  {
+    "date": "2026-12-04",
+    "topic": "Evening question: when learning something new on your phone, do you prefer someone showing you once or having the steps written down on paper",
+    "source": "claude-pm"
   }
 ]
