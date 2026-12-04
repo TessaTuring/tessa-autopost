@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-04",
+  "topic": "AI tools worth trying if you're one of the people caring for an aging parent",
+  "pillar": "AI tool picks for one kind of person",
+  "cover_mood": "graphic",
+  "caption": "Caring for a parent comes with a lot of paperwork, calls and small print. 🧡\n\nClaude and NotebookLM can help you make sense of long documents and letters.\nOtter.ai keeps notes from care calls, once everyone has agreed to the recording.\nGoogle Lens reads and translates tiny labels with your phone camera.\nThe last slide has a prompt to sort your care week and ask family for help.\n\nPlease check each tool's current pricing and privacy settings before you sign up, and keep account numbers, passwords and ID numbers out of chats.\n\nSave this for the next time the week feels full. 📌\nThe free guide, 10 AI Shortcuts, is in my bio.\nIf you'd like to practice step by step, the AI Made Simple 7-day guided workbook is linked in bio too.\n\n#caregiving #agingparents #aiforbeginners #familycaregiver #plainenglishai",
+  "images": [
+    "drafts/2026-12-04/01.jpg",
+    "drafts/2026-12-04/02.jpg",
+    "drafts/2026-12-04/03.jpg",
+    "drafts/2026-12-04/04.jpg",
+    "drafts/2026-12-04/05.jpg",
+    "drafts/2026-12-04/06.jpg",
+    "drafts/2026-12-04/07.jpg"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "AI tools for anyone caring for an aging parent",
+      "subtitle": "Four picks for paperwork, calls and labels",
+      "kicker": "AI tools for people caring for an aging parent"
+    },
+    {
+      "type": "text",
+      "kicker": "Claude",
+      "title": "Make sense of long paperwork",
+      "body": "Upload a long document, like a care home agreement or an insurance letter, and ask for a plain summary of key dates and what needs a reply. Cover account and ID numbers first.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "NotebookLM",
+      "title": "Ask questions about your parent's own documents",
+      "body": "Upload the files you keep for them, like a benefits letter or a service contract, then ask things like: when does this renew, and who do I call? It answers from those files.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "Otter.ai",
+      "title": "Keep notes from calls with care providers",
+      "body": "Ask everyone's permission first, then record a call about care plans. Otter.ai types it up and makes notes, so you can share what was said with the rest of the family.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "Google Lens",
+      "title": "Read small print and labels with your camera",
+      "body": "Open Google Lens and point your phone camera at a tiny-print label, a sign or a letter in another language. It can translate the words or search them for you.",
+      "prompt": ""
+    },
+    {
+      "type": "prompt",
+      "kicker": "Try this today",
+      "title": "Turn a messy care week into a simple plan",
+      "body": "Paste it into ChatGPT, Claude or Gemini. Tap the microphone to talk through your list if that is easier. Leave out account numbers, passwords and ID numbers.",
+      "prompt": "I help care for my [mum/dad]. Here are this week's appointments, errands and tasks: [list]. Ask me up to 3 questions first. Then make a simple day-by-day plan, a list of what I could hand to [sibling/friend], and a short text asking them for help."
+    },
+    {
+      "type": "cta",
+      "kicker": "Save this",
+      "title": "Keep this handy for the next busy care week",
+      "body": "Save this post so the tools are easy to find later. Grab the free guide, 10 AI Shortcuts, from the link in bio.",
+      "prompt": ""
+    }
+  ]
+}
