@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-05",
+  "topic": "Photograph your fridge and cupboard, have AI suggest dinners from what you already have, confirm what it spotted, then get one simple recipe with steps",
+  "pillar": "Home, family and everyday life (meals, trips, gifts, grandkids, celebrations)",
+  "cover_mood": "kitchen",
+  "caption": "Your fridge already has dinner in it. A photo helps you find it. 🥕\n\nSnap your fridge shelves and cupboard, attach the photos in ChatGPT, Claude or Gemini, and ask for 3 simple dinners using what you have.\nAsk it to list what it spotted so you can correct anything it misread.\nThen pick one and get easy step-by-step instructions. Check use-by dates on the packs yourself.\n\nSave this for the next evening you open the fridge and draw a blank. 📌\nMy free guide, 10 AI Shortcuts, is waiting for you at the link in bio.\n\n#mealplanning #leftoverideas #aiforbeginners #everydaytech #dinnerideas",
+  "images": [
+    "drafts/2026-12-05/01.jpg",
+    "drafts/2026-12-05/02.jpg",
+    "drafts/2026-12-05/03.jpg",
+    "drafts/2026-12-05/04.jpg",
+    "drafts/2026-12-05/05.jpg",
+    "drafts/2026-12-05/06.jpg",
+    "drafts/2026-12-05/07.jpg",
+    "drafts/2026-12-05/08.jpg"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Snap your fridge, get tonight's dinner sorted",
+      "subtitle": "One photo, three meals from what you have"
+    },
+    {
+      "type": "text",
+      "kicker": "The problem",
+      "title": "A full fridge and no idea what to make",
+      "body": "Half a roast, some veg, a lonely lemon. A quick photo lets the AI see what you have, so its dinner ideas use your own food.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "Step 1",
+      "title": "Take two quick photos",
+      "body": "Open the fridge and snap the shelves, then snap the cupboard. In ChatGPT, Claude or Gemini, tap the plus or paperclip icon to attach both photos.",
+      "prompt": ""
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 2",
+      "title": "Ask for meals from what it sees",
+      "body": "Fill in the brackets, then send it along with your photos.",
+      "prompt": "Here are photos of my fridge and cupboard. Suggest 3 simple dinners for [number] people using mostly what you can see. I have about [30 minutes] and we avoid [foods or allergies]. List anything I would need to buy."
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 3",
+      "title": "Check what it spotted",
+      "body": "Photos can be blurry, and a jar can hide behind the milk. A quick check keeps the ideas accurate.",
+      "prompt": "Before we pick a recipe, list every item you spotted in my photos. Mark anything you were unsure about so I can correct it."
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 4",
+      "title": "Get one recipe, step by step",
+      "body": "Check the use-by dates on the packs yourself. The AI cannot read them reliably from a photo.",
+      "prompt": "Let's make dinner number [1, 2 or 3]. Give me the steps in order with rough times, in short simple lines. Flag anything I should double-check, like cooking times or oven temperature."
+    },
+    {
+      "type": "text",
+      "kicker": "Tip",
+      "title": "Prefer talking? Use the microphone",
+      "body": "Tap the microphone icon and say what you fancy, like something warm and quick, or soft enough for the grandkids. The AI will adjust its ideas.",
+      "prompt": ""
+    },
+    {
+      "type": "cta",
+      "kicker": "Save this",
+      "title": "Keep it for the next busy evening",
+      "body": "Save this post so the prompts are ready at dinnertime. For more simple tricks, grab the free guide, 10 AI Shortcuts, with the link in bio.",
+      "prompt": ""
+    }
+  ]
+}
