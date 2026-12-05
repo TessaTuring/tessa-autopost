@@ -133,5 +133,10 @@
     "date": "2026-12-05",
     "topic": "Photograph your fridge and cupboard, have AI suggest dinners from what you already have, confirm what it spotted, then get one simple recipe with steps",
     "cover_mood": "kitchen"
+  },
+  {
+    "date": "2026-12-06",
+    "topic": "Double-check an AI answer by pasting it into a second free AI tool for a fact-check, then confirming any disagreements with an official source",
+    "cover_mood": "desk"
   }
 ]

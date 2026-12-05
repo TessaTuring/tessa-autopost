@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-06",
+  "topic": "Double-check an AI answer by pasting it into a second free AI tool for a fact-check, then confirming any disagreements with an official source",
+  "pillar": "Staying safe and confident with AI (suspicious messages, privacy, double-checking answers)",
+  "cover_mood": "desk",
+  "caption": "Got an AI answer that sounds a little too confident? 🤔\n\nCopy it and paste it into a second free tool, like Gemini or Claude.\nAsk it to fact-check every point and say how sure it is.\nWherever the two disagree, check the official website before you act on it.\nAnd keep account numbers and passwords out of the chat. 🔒\n\nSave this for the next time an answer feels shaky.\n\nMy free guide, 10 AI Shortcuts, is waiting for you at the link in bio. 💛\n\n#aiforbeginners #chatgpttips #techtipsforseniors #onlinesafety #plainenglishai",
+  "images": [
+    "drafts/2026-12-06/01.jpg",
+    "drafts/2026-12-06/02.jpg",
+    "drafts/2026-12-06/03.jpg",
+    "drafts/2026-12-06/04.jpg",
+    "drafts/2026-12-06/05.jpg",
+    "drafts/2026-12-06/06.jpg",
+    "drafts/2026-12-06/07.jpg"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Ask a second AI to check the first one",
+      "subtitle": "A free fact-check in under a minute"
+    },
+    {
+      "type": "text",
+      "kicker": "Why bother",
+      "title": "AI answers can sound sure and still be wrong",
+      "body": "Chatbots sometimes mix up dates, rules or prices. A quick check from a second free tool helps you spot the shaky parts before you rely on them.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "Step 1",
+      "title": "Copy the answer you got",
+      "body": "In the ChatGPT app, tap the copy icon under the reply. It looks like two small overlapping squares. On a computer, you can highlight the text and copy it.",
+      "prompt": ""
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 2",
+      "title": "Paste it into Gemini or Claude",
+      "body": "Open the second app, start a new chat, and paste the answer in with this prompt.",
+      "prompt": "Another AI gave me this answer about [topic]. Please fact-check it. List anything that looks wrong, out of date or missing, explain why in plain English, and tell me how sure you are about each point. Here is the answer: [paste answer]"
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 3",
+      "title": "Find out where to confirm it",
+      "body": "Where the two tools disagree, ask the AI what official place can settle it.",
+      "prompt": "For each point where you disagree with the other answer, tell me what kind of official source would have the correct information, such as a government website or the company's own site, and what words I should search for to find it."
+    },
+    {
+      "type": "text",
+      "kicker": "Keep it safe",
+      "title": "Share the question, keep your details",
+      "body": "Before you paste, delete account numbers, passwords, ID numbers and full addresses. The AI can check the facts without them.",
+      "prompt": ""
+    },
+    {
+      "type": "cta",
+      "kicker": "Save this",
+      "title": "Save it for the next answer you are unsure of",
+      "body": "Want more simple tricks like this one? Grab my free guide, 10 AI Shortcuts, from the link in bio.",
+      "prompt": ""
+    }
+  ]
+}
