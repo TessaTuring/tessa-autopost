@@ -223,5 +223,20 @@
     "date": "2026-12-04",
     "topic": "Evening question: when learning something new on your phone, do you prefer someone showing you once or having the steps written down on paper",
     "source": "claude-pm"
+  },
+  {
+    "date": "2026-12-05",
+    "topic": "The error code",
+    "source": "library"
+  },
+  {
+    "date": "2026-12-05",
+    "topic": "Photograph holiday cookie recipe cards and have AI build a one-oven baking timeline grouped by temperature, with chill times and butter softening",
+    "source": "claude-am"
+  },
+  {
+    "date": "2026-12-05",
+    "topic": "Evening question: mailing paper holiday cards this year or sending a photo and a note by text",
+    "source": "claude-pm"
   }
 ]

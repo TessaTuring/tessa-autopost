@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-05",
+  "slot": "am",
+  "topic": "Photograph holiday cookie recipe cards and have AI build a one-oven baking timeline grouped by temperature, with chill times and butter softening",
+  "text": "Baking several kinds of holiday cookies with one oven? Snap photos of the recipe cards, add them with the paperclip button, and paste:\n\nI have one oven and these [number] recipes. Starting at [time], make a timeline that groups bakes by temperature, mixes any dough that needs chilling first, and says when to set out butter.\n\nCheck the temperatures it read against your cards before you start.\n\nWhich cookie do you always bake first?",
+  "source": "claude"
+}
