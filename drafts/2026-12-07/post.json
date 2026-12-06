@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-07",
+  "topic": "Screenshot a touchy family text, ask AI how it might be meant and how your reply could come across, then pick from three calm reply drafts",
+  "pillar": "Email, texts and staying in touch (replies, family group chats, thank-you notes)",
+  "cover_mood": "phone",
+  "caption": "That text from family you have read five times and still do not know how to answer? 💬\n\nScreenshot it and ask ChatGPT, Claude or Gemini how the person might be feeling.\nThen paste in your draft reply and ask how it could come across.\nFinish by asking for three short, calm options and pick the one that sounds most like you.\nCrop out phone numbers before you share any screenshot.\n\nSave this for the next message that makes you pause 📌\nMy free guide, 10 AI Shortcuts, is waiting for you at the link in bio.\n\n#familytexts #aitips #chatgptforbeginners #stayingintouch #plainenglishai",
+  "images": [
+    "drafts/2026-12-07/01.jpg",
+    "drafts/2026-12-07/02.jpg",
+    "drafts/2026-12-07/03.jpg",
+    "drafts/2026-12-07/04.jpg",
+    "drafts/2026-12-07/05.jpg",
+    "drafts/2026-12-07/06.jpg",
+    "drafts/2026-12-07/07.jpg"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Check how your reply sounds before you send it",
+      "subtitle": "For the family texts that feel tricky"
+    },
+    {
+      "type": "text",
+      "kicker": "The situation",
+      "title": "A family text you are unsure how to answer",
+      "body": "A short reply that feels cold, or a relative upset about holiday plans. A free tool like ChatGPT can help you read the tone and find calm words first.",
+      "prompt": ""
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 1: Read the tone",
+      "title": "Share a screenshot of the message",
+      "body": "In ChatGPT, tap the plus sign or paperclip to add your screenshot. Crop out phone numbers and anything private first.",
+      "prompt": "Here is a screenshot of a text from my [relationship, e.g. sister]. In plain words, tell me how she might be feeling and what she seems to be asking for. Point out anything I might be reading too much into."
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 2: Test your reply",
+      "title": "Ask how your words might land",
+      "body": "Type or say the reply you have in mind. The AI points out words that could sound sharper than you mean.",
+      "prompt": "Here is the reply I am thinking of sending: [your reply]. How might it come across to her? Point out any words that could sound sharp, cold or defensive, and suggest a warmer version that keeps my meaning."
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 3: Pick a reply",
+      "title": "Get three calm options to choose from",
+      "body": "Seeing a few versions side by side makes it easier to choose the one that sounds like you.",
+      "prompt": "Write three short replies I could send: one that simply says I hear her, one that suggests a phone call, and one that answers her question about [topic]. Keep each under 40 words and make them sound like a text from family."
+    },
+    {
+      "type": "text",
+      "kicker": "Tip",
+      "title": "Talk it through out loud if typing feels slow",
+      "body": "Tap the microphone in the chat box and explain the backstory in your own words. Then read the final reply aloud once, change anything that sounds unlike you, and send.",
+      "prompt": ""
+    },
+    {
+      "type": "cta",
+      "kicker": "Keep this handy",
+      "title": "Save this for the next tricky text",
+      "body": "Want more simple tricks like this? Grab the free guide, 10 AI Shortcuts, from the link in bio.",
+      "prompt": ""
+    }
+  ]
+}

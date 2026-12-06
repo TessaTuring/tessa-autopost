@@ -138,5 +138,10 @@
     "date": "2026-12-06",
     "topic": "Double-check an AI answer by pasting it into a second free AI tool for a fact-check, then confirming any disagreements with an official source",
     "cover_mood": "desk"
+  },
+  {
+    "date": "2026-12-07",
+    "topic": "Screenshot a touchy family text, ask AI how it might be meant and how your reply could come across, then pick from three calm reply drafts",
+    "cover_mood": "phone"
   }
 ]
