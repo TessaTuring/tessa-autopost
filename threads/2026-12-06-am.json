@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-06",
+  "slot": "am",
+  "topic": "Ask AI to quote the exact line from a photographed letter or statement behind each answer, so you can check it against the paper",
+  "text": "When AI reads a photo of a letter or statement for you, ask it to quote the exact words it used so you can check its answer against the paper.\n\nRead this [letter or statement] and tell me [what I owe and by when]. Quote the exact line each answer came from. If it isn't on the page, say \"not stated.\"\n\nCover account numbers with your thumb before you snap the photo.\n\nWhich letter in your pile would you try this on first?",
+  "source": "claude"
+}

@@ -1,0 +1,6 @@
+{
+  "date": "2026-12-06",
+  "topic": "The training switch",
+  "text": "Most AI apps let you choose whether your chats help train future versions. In ChatGPT it's under Settings, then Data controls, called Improve the model for everyone. In Claude it's under Settings, then Privacy.\n\nSwitch it off if you'd like your chats kept out of training, and keep account numbers and passwords out of every chat either way. Did you know this setting existed?",
+  "source": "library"
+}

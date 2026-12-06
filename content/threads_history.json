@@ -238,5 +238,20 @@
     "date": "2026-12-05",
     "topic": "Evening question: mailing paper holiday cards this year or sending a photo and a note by text",
     "source": "claude-pm"
+  },
+  {
+    "date": "2026-12-06",
+    "topic": "The training switch",
+    "source": "library"
+  },
+  {
+    "date": "2026-12-06",
+    "topic": "Ask AI to quote the exact line from a photographed letter or statement behind each answer, so you can check it against the paper",
+    "source": "claude-am"
+  },
+  {
+    "date": "2026-12-06",
+    "topic": "Evening question: how you keep track of your passwords, a paper notebook or saved on your phone or computer",
+    "source": "claude-pm"
   }
 ]
