@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-08",
+  "topic": "Write a short note on how you like answers explained, save it once in ChatGPT's settings or your Notes app, and every AI reply comes back plain, short and step by step",
+  "pillar": "Getting started with AI (where to find it, how to ask, the AI already on your phone)",
+  "cover_mood": "kitchen",
+  "caption": "Wish AI would explain things the way a patient friend does? You can ask it to, once. ☕\n\nWrite a short note: plain English, short answers, numbered steps, and a heads-up on what to double-check.\nSave it in ChatGPT under Personalization, or keep it in your Notes app and paste it into Gemini or Meta AI.\nThen every answer starts out the way you like it.\n\nSave this so you have the note ready to copy.\nMy free guide, 10 AI Shortcuts, is waiting for you via the link in bio.\n\n#aiforbeginners #chatgpttips #plainenglish #techtips #learnai",
+  "images": [
+    "drafts/2026-12-08/01.jpg",
+    "drafts/2026-12-08/02.jpg",
+    "drafts/2026-12-08/03.jpg",
+    "drafts/2026-12-08/04.jpg",
+    "drafts/2026-12-08/05.jpg",
+    "drafts/2026-12-08/06.jpg",
+    "drafts/2026-12-08/07.jpg",
+    "drafts/2026-12-08/08.jpg"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Tell AI once how you like things explained",
+      "subtitle": "A one-time setup for plainer answers"
+    },
+    {
+      "type": "text",
+      "kicker": "The idea",
+      "title": "Answers too long or full of jargon?",
+      "body": "You can write a short note about how you like things explained. The AI reads it before every chat, so each answer starts out the way you want it.",
+      "prompt": ""
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 1",
+      "title": "Write your note",
+      "body": "Copy this, fill in the bracket, and change anything that does not suit you.",
+      "prompt": "Explain things in plain English with no jargon. Keep answers short unless I ask for more. Number any steps and give them one at a time. I use [an iPhone or an Android phone]. If my question is unclear, ask me one question first. Point out anything I should double-check."
+    },
+    {
+      "type": "text",
+      "kicker": "Step 2",
+      "title": "Save it in ChatGPT",
+      "body": "In ChatGPT, tap your profile picture, then Personalization, and paste your note into the instructions box. Tap Save. Claude has a similar box in its Settings.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "Using another app?",
+      "title": "Keep the note in your phone's Notes app",
+      "body": "Starting a chat in Gemini or Meta AI? Copy your note, paste it at the top of a new chat, then type or say your question underneath it.",
+      "prompt": ""
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 3",
+      "title": "Check that it worked",
+      "body": "Open a new chat and try this. Edit your note if anything still feels off.",
+      "prompt": "Using my preferences, explain [how to make the text bigger on my phone]. Then list which of my preferences you followed."
+    },
+    {
+      "type": "text",
+      "kicker": "Keep it private",
+      "title": "Your note only needs your preferences",
+      "body": "Leave account numbers, passwords, ID numbers and your address out of it. You can edit or delete the note any time in the same spot.",
+      "prompt": ""
+    },
+    {
+      "type": "cta",
+      "kicker": "Save this",
+      "title": "Set it up once, use it every day",
+      "body": "Save this post for when you sit down to try it. For more simple tricks, grab the free guide, 10 AI Shortcuts, from the link in bio.",
+      "prompt": ""
+    }
+  ]
+}
