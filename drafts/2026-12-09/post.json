@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-09",
+  "topic": "Photograph pages of a long booklet or policy, ask AI one question, have it quote the exact words with the page number, then get a plain-English explanation and questions to ask the company",
+  "pillar": "Letters, forms and paperwork made plain (general help only, never legal or financial advice)",
+  "cover_mood": "sofa",
+  "caption": "That thick booklet in the drawer just got a lot easier to read 📘\n\nSnap a few pages and ask ChatGPT one clear question.\nHave it quote the exact words and give the page number, so you can find the line yourself.\nThen ask for a plain-English version and three questions to put to the company.\nCover any account or policy numbers before you take the photo.\n\nSave this for the next time a booklet lands on your doormat 📌\nThe free guide, 10 AI Shortcuts, is waiting in the link in bio.\nIf you'd like to practice step by step, the AI Made Simple 7-day guided workbook is linked there too.\n\n#paperworkhelp #aiforbeginners #chatgpttips #plainenglish #techhelpforadults",
+  "images": [
+    "drafts/2026-12-09/01.jpg",
+    "drafts/2026-12-09/02.jpg",
+    "drafts/2026-12-09/03.jpg",
+    "drafts/2026-12-09/04.jpg",
+    "drafts/2026-12-09/05.jpg",
+    "drafts/2026-12-09/06.jpg",
+    "drafts/2026-12-09/07.jpg"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Find the one line you need in a long booklet",
+      "subtitle": "A photo, one question, the exact words"
+    },
+    {
+      "type": "text",
+      "kicker": "The problem",
+      "title": "The answer is in there somewhere",
+      "body": "Insurance booklets, warranty leaflets and council guides can run to dozens of pages. Often you need one answer, like whether a repair is covered or when a form is due.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "Step 1",
+      "title": "Take clear photos of the pages",
+      "body": "Photograph a few pages at a time in good light. In the ChatGPT app, tap the plus sign to add them. Cover any account, policy or ID numbers before you take the photo.",
+      "prompt": ""
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 2",
+      "title": "Ask it to quote the exact words",
+      "body": "The exact quote and page number let you find the line in the booklet and read it yourself.",
+      "prompt": "These photos are pages from my [type of booklet, e.g. home insurance policy]. My question is: [your question]. Find the part that answers it, quote those words exactly and give the page number. If these pages do not cover it, tell me plainly."
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 3",
+      "title": "Get it in plain English, plus questions",
+      "body": "Take those questions with you when you call the number printed on the booklet or on your card.",
+      "prompt": "Explain that quote in plain English in two or three short sentences. Then list anything that is unclear or depends on details only the company can confirm, and write three short questions I could ask them."
+    },
+    {
+      "type": "text",
+      "kicker": "Good to know",
+      "title": "Check the quote with your own eyes",
+      "body": "AI can misread a blurry photo or miss a page. Find the quoted words in the booklet yourself. The company has the final say on what your booklet means for you.",
+      "prompt": ""
+    },
+    {
+      "type": "cta",
+      "kicker": "Save this",
+      "title": "Keep this for the next thick booklet",
+      "body": "Save this post so it is ready when the next one arrives. For more simple tricks like this, grab the free guide, 10 AI Shortcuts, from the link in bio.",
+      "prompt": ""
+    }
+  ]
+}
