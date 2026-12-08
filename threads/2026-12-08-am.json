@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-08",
+  "slot": "am",
+  "topic": "Have AI repeat your question back in one sentence and suggest clearer wording before it answers",
+  "text": "A quick question typed into ChatGPT over morning coffee can come back with a long answer to something you didn't quite mean. Adding one line to your question helps.\n\n\"Before answering, repeat my question back in one sentence and suggest a clearer way to ask it. Wait for my yes. My question: [your question]\"\n\nSave the clearer wording in your Notes app so you can reuse it next time. What would you ask it first?",
+  "source": "claude"
+}

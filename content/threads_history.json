@@ -268,5 +268,20 @@
     "date": "2026-12-07",
     "topic": "Evening question: when the family group chat gets busy, do you read every message or skip ahead to the newest ones",
     "source": "claude-pm"
+  },
+  {
+    "date": "2026-12-08",
+    "topic": "What is this thing?",
+    "source": "library"
+  },
+  {
+    "date": "2026-12-08",
+    "topic": "Have AI repeat your question back in one sentence and suggest clearer wording before it answers",
+    "source": "claude-am"
+  },
+  {
+    "date": "2026-12-08",
+    "topic": "Evening question: have you spotted the Meta AI circle in WhatsApp or Messenger yet, and did you try it or leave it alone",
+    "source": "claude-pm"
   }
 ]
