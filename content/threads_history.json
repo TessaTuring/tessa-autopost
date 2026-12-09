@@ -283,5 +283,20 @@
     "date": "2026-12-08",
     "topic": "Evening question: have you spotted the Meta AI circle in WhatsApp or Messenger yet, and did you try it or leave it alone",
     "source": "claude-pm"
+  },
+  {
+    "date": "2026-12-09",
+    "topic": "The complaint with a deadline",
+    "source": "library"
+  },
+  {
+    "date": "2026-12-09",
+    "topic": "Have AI write a Gmail search to find a buried renewal or warranty email from one company since a set date, with attachments",
+    "source": "claude-am"
+  },
+  {
+    "date": "2026-12-09",
+    "topic": "Evening question: where important papers live as the year winds down, a labeled folder or a pile saved for sorting in January",
+    "source": "claude-pm"
   }
 ]

@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-09",
+  "slot": "am",
+  "topic": "Have AI write a Gmail search to find a buried renewal or warranty email from one company since a set date, with attachments",
+  "text": "That renewal or warranty email you need is buried somewhere under a year of newsletters. AI can write the exact Gmail search to find it.\n\nWrite a Gmail search I can paste in to find emails from [company] about [topic] since [month and year] that have attachments. Explain each part in one line.\n\nPaste it into the search bar at the top of Gmail. If too much comes up, ask for a narrower version.\n\nWhich company's emails would you look for first?",
+  "source": "claude"
+}
