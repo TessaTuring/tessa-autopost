@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-10",
+  "topic": "Photograph your household bills, have AI build one date-ordered bill list, add the ones with no paper by voice, then flag what to double-check",
+  "pillar": "Money and household admin (bills, budgets, subscriptions; general tips only, never financial advice)",
+  "cover_mood": "kitchen",
+  "caption": "Bills arriving from everywhere? Here's one calm list for all of them 🧾\n\nSnap a photo of each bill (cover your account numbers first) and ask AI to put every due date in order.\nThen tap the microphone to add the ones that only come by email or autopay.\nLast step: ask it what to double-check before you pay.\n\nSave this for the 1st of the month 📌\nMy free guide, 10 AI Shortcuts, is in the link in bio.\n\n#householdbills #billorganizing #aiforbeginners #chatgpttips #moneyadmin",
+  "images": [
+    "drafts/2026-12-10/01.jpg",
+    "drafts/2026-12-10/02.jpg",
+    "drafts/2026-12-10/03.jpg",
+    "drafts/2026-12-10/04.jpg",
+    "drafts/2026-12-10/05.jpg",
+    "drafts/2026-12-10/06.jpg",
+    "drafts/2026-12-10/07.jpg",
+    "drafts/2026-12-10/08.jpg"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Snap your bills, get one list of every due date",
+      "subtitle": "A calmer month of bills in 3 prompts"
+    },
+    {
+      "type": "text",
+      "kicker": "The problem",
+      "title": "Bills show up on different days, in different places",
+      "body": "Some come in the post, some by email, some as an app alert. One list in date order shows the whole month at a glance. A quick phone photo of each bill gets you started.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "Before you snap",
+      "title": "Cover the private numbers first",
+      "body": "Fold over or crop out account numbers and anything with your ID or passwords. The AI only needs the company, amount and due date. In ChatGPT, tap the plus sign to add photos.",
+      "prompt": ""
+    },
+    {
+      "type": "prompt",
+      "kicker": "Prompt 1: Build the list",
+      "title": "Turn your bill photos into one dated list",
+      "body": "Add the photos, paste this, and send. Gemini, Claude and Meta AI can read photos too.",
+      "prompt": "I'm adding photos of my household bills. For each one, list the company, what it's for, the amount due and the due date. Put them all in one list in date order for [month]. If any detail is cut off or hard to read, mark it as unclear and leave it blank."
+    },
+    {
+      "type": "prompt",
+      "kicker": "Prompt 2: Fill the gaps",
+      "title": "Add the bills with no paper by talking",
+      "body": "Tap the microphone in the chat box and say the rest out loud. Rough amounts are fine.",
+      "prompt": "Add these to my list: [bill name, rough amount, due day, autopay or paid by hand]. Then mark which bills I pay by hand, and split those into two check-in days, the [1st] and the [15th], so I know what to pay on each day."
+    },
+    {
+      "type": "prompt",
+      "kicker": "Prompt 3: Check it",
+      "title": "Ask what to double-check",
+      "body": "This catches mix-ups before they cost you a late fee.",
+      "prompt": "Look over my bill list and flag anything I should double-check: amounts that look estimated or unusual, due dates that land on a weekend or holiday, and any common household bill that seems to be missing from the list."
+    },
+    {
+      "type": "text",
+      "kicker": "Keep it handy",
+      "title": "Put the list where you will see it",
+      "body": "Copy it into your Notes app, or print it for the fridge. Before paying, check each amount against the real bill or the company's official website.",
+      "prompt": ""
+    },
+    {
+      "type": "cta",
+      "kicker": "Save this",
+      "title": "Save it for the start of next month",
+      "body": "Want more simple ways AI can help at home? Grab my free guide, 10 AI Shortcuts, from the link in bio.",
+      "prompt": ""
+    }
+  ]
+}

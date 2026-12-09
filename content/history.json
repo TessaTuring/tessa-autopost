@@ -153,5 +153,10 @@
     "date": "2026-12-09",
     "topic": "Photograph pages of a long booklet or policy, ask AI one question, have it quote the exact words with the page number, then get a plain-English explanation and questions to ask the company",
     "cover_mood": "sofa"
+  },
+  {
+    "date": "2026-12-10",
+    "topic": "Photograph your household bills, have AI build one date-ordered bill list, add the ones with no paper by voice, then flag what to double-check",
+    "cover_mood": "kitchen"
   }
 ]
