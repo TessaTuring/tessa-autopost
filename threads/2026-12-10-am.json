@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-10",
+  "slot": "am",
+  "topic": "Photograph a handwritten holiday gift list and have AI turn it into a Google Sheets table with a budget formula showing what's left",
+  "text": "If your gift list is scribbled on an envelope, AI can turn it into a tracker that does the math.\n\nHere's a photo of my gift list for [number] people. Make a table I can paste into Google Sheets with columns for Name, Gift, Budget and Spent, and a formula showing what's left. Ask about any words you can't read first.\n\nTap the plus or paperclip to add the photo, then paste the table into a blank sheet.\n\nHow many names are on your list this year?",
+  "source": "claude"
+}
