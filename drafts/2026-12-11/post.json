@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-11",
+  "topic": "AI tools worth trying if you're one of the retirees",
+  "pillar": "AI tool picks for one kind of person",
+  "cover_mood": "graphic",
+  "caption": "Four AI tools worth a look if you're enjoying retirement 🌿\n\nPerplexity answers questions and shows you the websites it used.\nNotebookLM lets you ask questions about your own documents, like a club handbook or a manual.\nGoogle Lens identifies plants, labels and signs through your phone camera, and Canva helps you make a flyer for your group.\nPlease check each tool's current pricing and privacy settings before you sign up.\n\nSave this post so the list is here when you need it 📌\nThe free guide, 10 AI Shortcuts, is in my bio.\nIf you'd like to practice step by step, the AI Made Simple 7-day guided workbook is linked there too.\n\n#aiforbeginners #retirementlife #plainenglishai #techtips #learnsomethingnew",
+  "images": [
+    "drafts/2026-12-11/01.jpg",
+    "drafts/2026-12-11/02.jpg",
+    "drafts/2026-12-11/03.jpg",
+    "drafts/2026-12-11/04.jpg",
+    "drafts/2026-12-11/05.jpg",
+    "drafts/2026-12-11/06.jpg",
+    "drafts/2026-12-11/07.jpg"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "AI tools worth trying in retirement",
+      "subtitle": "Four picks for hobbies, clubs and questions",
+      "kicker": "AI tools for retirees"
+    },
+    {
+      "type": "text",
+      "kicker": "Perplexity",
+      "title": "Get answers with the sources listed",
+      "body": "Ask about a garden pest, a town you plan to visit or a news story, and see which websites the answer came from. Tap a source to read more before you rely on it.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "NotebookLM",
+      "title": "Ask questions about your own documents",
+      "body": "Upload a club handbook, a trip itinerary or an appliance manual, then ask a plain question about it. Skip any pages with account or ID numbers.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "Google Lens",
+      "title": "Identify plants, labels and signs with your camera",
+      "body": "Point your phone camera at a mystery plant on a walk, small print on a label or a sign in another language, then tap to identify, translate or search it.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "Canva",
+      "title": "Make a flyer for your club or event",
+      "body": "Pick a flyer design, add the details for your book club, walking group or community sale, and try its AI features for help along the way. Print it or share it.",
+      "prompt": ""
+    },
+    {
+      "type": "prompt",
+      "kicker": "Try this today",
+      "title": "Find a simple first step for your project",
+      "body": "Paste this into ChatGPT, Claude or Gemini. Prefer to talk? Tap the microphone icon and say it aloud.",
+      "prompt": "I'm retired and I'd like to use AI to help with [project or hobby, e.g. planning a trip, running a club, researching family history]. Ask me 3 short questions first, one at a time. Then suggest one simple way to start this week, with numbered steps."
+    },
+    {
+      "type": "cta",
+      "kicker": "Save this",
+      "title": "Keep this list for later",
+      "body": "Tap save so you can find these tools again. For more plain-English help, grab the free guide, 10 AI Shortcuts, with the link in bio.",
+      "prompt": ""
+    }
+  ]
+}
