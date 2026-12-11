@@ -313,5 +313,20 @@
     "date": "2026-12-10",
     "topic": "Evening question: when a bank or card statement arrives in December, do you read it line by line or glance at the total",
     "source": "claude-pm"
+  },
+  {
+    "date": "2026-12-11",
+    "topic": "Weight what matters",
+    "source": "library"
+  },
+  {
+    "date": "2026-12-11",
+    "topic": "Morning speaking practice for a new language using voice mode, with AI playing a patient café server who gently corrects one mistake at a time",
+    "source": "claude-am"
+  },
+  {
+    "date": "2026-12-11",
+    "topic": "Evening question: a hobby you'd like to pick up this winter with a patient helper on your phone, like identifying birds at the feeder or learning to read music",
+    "source": "claude-pm"
   }
 ]
