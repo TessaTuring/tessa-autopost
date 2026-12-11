@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-12",
+  "topic": "Photograph a gift box before wrapping it, have AI list every battery, tool, charger, app and setup step it needs, then get a shopping list and a night-before checklist",
+  "pillar": "Home, family and everyday life (meals, trips, gifts, grandkids, celebrations)",
+  "cover_mood": "kitchen",
+  "caption": "Before you wrap that gift, take a few photos of the box 📦\n\nAI can read the small print and tell you about batteries, tools, chargers and any app it needs.\nThen it turns that into a short shopping list and a night-before checklist.\nDouble-check battery sizes on the box yourself, since tiny print is easy to misread.\nKeep passwords and account details out of the chat.\n\nSave this for wrapping night 🎁\nMy free guide, 10 AI Shortcuts, is waiting for you at the link in bio.\n\n#aiforbeginners #holidaygifts #grandparents #chatgpttips #christmasprep",
+  "images": [
+    "drafts/2026-12-12/01.jpg",
+    "drafts/2026-12-12/02.jpg",
+    "drafts/2026-12-12/03.jpg",
+    "drafts/2026-12-12/04.jpg",
+    "drafts/2026-12-12/05.jpg",
+    "drafts/2026-12-12/06.jpg",
+    "drafts/2026-12-12/07.jpg"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Photograph the gift box before you wrap it",
+      "subtitle": "Batteries, tools and setup, sorted early"
+    },
+    {
+      "type": "text",
+      "kicker": "The problem",
+      "title": "Christmas morning, and it needs batteries",
+      "body": "Many toys and gadgets need batteries, a screwdriver, an app or a full charge before they work. The box usually says so, in very small print on the back.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "Step 1",
+      "title": "Take clear photos of every side of the box",
+      "body": "Open ChatGPT, Claude, Gemini or Meta AI. Tap the plus or camera icon next to the message box to add your photos. Include the back and sides, where the small print sits.",
+      "prompt": ""
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 2",
+      "title": "Ask what it needs to work on the day",
+      "body": "Send this with your photos. Fill in the age so it can flag anything that looks wrong for the child.",
+      "prompt": "This is a gift for a [age]-year-old. From these box photos, list everything needed to use it on the day: battery type and how many, tools, charger, app or account, Wi-Fi, and setup time. Quote the box wording for each and say what you could not read."
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 3",
+      "title": "Get a shopping list and a night-before plan",
+      "body": "Charge it, add batteries and download any app before you wrap. Keep the receipt somewhere you can find it.",
+      "prompt": "Turn that into a short shopping list I can show at the store. Then give me a night-before checklist: what to charge, unpack, assemble or download before I wrap [gift name], so it works as soon as it is opened."
+    },
+    {
+      "type": "text",
+      "kicker": "Double-check",
+      "title": "Read the battery size on the box yourself",
+      "body": "AI can misread tiny print in a photo, so confirm battery sizes before you buy. If an app asks for an account, set it up yourself and keep passwords out of the chat.",
+      "prompt": ""
+    },
+    {
+      "type": "cta",
+      "kicker": "Save this",
+      "title": "Save it for your wrapping night",
+      "body": "Tap save so it is ready when the gifts come out. For more simple tricks like this, grab my free guide, 10 AI Shortcuts, from the link in bio.",
+      "prompt": ""
+    }
+  ]
+}
