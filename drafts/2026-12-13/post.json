@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-13",
+  "topic": "Use voice mode in ChatGPT, Claude or Gemini to role-play a practice scam phone call, get a debrief on the pressure tricks used, then settle on one exit line and call the company back on its official number",
+  "pillar": "Staying safe and confident with AI (suspicious messages, privacy, double-checking answers)",
+  "cover_mood": "phone",
+  "caption": "What would you say if a scam caller rang right now? 📞\n\nYou can rehearse it safely with the free AI tools on your phone.\nTurn on voice mode, ask it to play a pretend scam caller, and practice hanging up.\nThen ask it to name every pressure trick it used, so you spot them faster next time.\nFor any real call, hang up and ring the company on the number on your card or its official website.\n\nSave this for later so the prompts are ready when you are 🔖\nMy free guide, 10 AI Shortcuts, is waiting for you at the link in bio.\n\n#scamawareness #phonescams #aiforbeginners #chatgpttips #staysafeonline",
+  "images": [
+    "drafts/2026-12-13/01.jpg",
+    "drafts/2026-12-13/02.jpg",
+    "drafts/2026-12-13/03.jpg",
+    "drafts/2026-12-13/04.jpg",
+    "drafts/2026-12-13/05.jpg",
+    "drafts/2026-12-13/06.jpg",
+    "drafts/2026-12-13/07.jpg",
+    "drafts/2026-12-13/08.jpg"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Practice hanging up on a scam caller with AI",
+      "subtitle": "A safe rehearsal you can do by voice"
+    },
+    {
+      "type": "text",
+      "kicker": "Why practice",
+      "title": "Scam calls count on catching you off guard",
+      "body": "They rush you and sound official. A short practice run lets you hear those pressure lines ahead of time, so your words are ready if a real call ever comes.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "Step 1",
+      "title": "Turn on voice so it feels like a real call",
+      "body": "Open ChatGPT, Claude or Gemini. Tap the voice or microphone button next to the typing box. Now you can talk and listen, just like a phone call.",
+      "prompt": ""
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 2: Say or paste this",
+      "title": "Start the practice call",
+      "body": "Pick the kind of caller you want to practice with. Hang up whenever you feel ready.",
+      "prompt": "Role-play a practice scam call so I can rehearse. Pretend to be a caller saying you are from [my bank / a parcel company / a grandchild in trouble]. Use the usual pressure tricks, one at a time. I will practice saying no and ending the call."
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 3: The debrief",
+      "title": "Ask what tricks it used on you",
+      "body": "This is where the learning happens. You hear each warning sign named plainly.",
+      "prompt": "Now step out of the role-play. List each pressure trick you used, the exact words that gave it away, and one calm sentence I could say back to each. Keep it short and plain."
+    },
+    {
+      "type": "text",
+      "kicker": "Keep it safe",
+      "title": "Use made-up answers during practice",
+      "body": "The caller is pretend, so never type or say real account numbers, passwords or ID numbers. Keep those private on any call you did not make yourself.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "Your exit line",
+      "title": "One sentence to say every time",
+      "body": "Try: I will call you back on the number I already have. Then hang up and call the company using the number on your card or its official website.",
+      "prompt": ""
+    },
+    {
+      "type": "cta",
+      "kicker": "Save this",
+      "title": "Keep it handy for your next practice run",
+      "body": "Tap save so these prompts are here when you want them. For more simple tricks, grab my free guide, 10 AI Shortcuts, from the link in bio.",
+      "prompt": ""
+    }
+  ]
+}
