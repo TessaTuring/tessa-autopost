@@ -328,5 +328,20 @@
     "date": "2026-12-11",
     "topic": "Evening question: a hobby you'd like to pick up this winter with a patient helper on your phone, like identifying birds at the feeder or learning to read music",
     "source": "claude-pm"
+  },
+  {
+    "date": "2026-12-12",
+    "topic": "The contractor quote",
+    "source": "library"
+  },
+  {
+    "date": "2026-12-12",
+    "topic": "Holiday road trip: describe your travel plan to AI, have it ask questions first, then list what could go wrong with a simple fix for each",
+    "source": "claude-am"
+  },
+  {
+    "date": "2026-12-12",
+    "topic": "Evening question: with family spread out this December, catching up with grandkids or far-off relatives by video call or a regular phone call",
+    "source": "claude-pm"
   }
 ]
