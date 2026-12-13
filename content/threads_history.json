@@ -343,5 +343,20 @@
     "date": "2026-12-12",
     "topic": "Evening question: with family spread out this December, catching up with grandkids or far-off relatives by video call or a regular phone call",
     "source": "claude-pm"
+  },
+  {
+    "date": "2026-12-13",
+    "topic": "Check the answer",
+    "source": "library"
+  },
+  {
+    "date": "2026-12-13",
+    "topic": "Photograph a December donation request letter and have AI point out pressure tactics or warning signs, then list what to verify and where to check each item yourself, calling only the number on the charity's own website",
+    "source": "claude-am"
+  },
+  {
+    "date": "2026-12-13",
+    "topic": "Evening question: when an AI answer surprises you, do you look it up somewhere else or ask someone you trust to double-check it",
+    "source": "claude-pm"
   }
 ]
