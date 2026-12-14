@@ -173,5 +173,10 @@
     "date": "2026-12-13",
     "topic": "Use voice mode in ChatGPT, Claude or Gemini to role-play a practice scam phone call, get a debrief on the pressure tricks used, then settle on one exit line and call the company back on its official number",
     "cover_mood": "phone"
+  },
+  {
+    "date": "2026-12-15",
+    "topic": "Photograph the confusing buttons and symbols on an appliance or remote, have AI explain each one, get step-by-step presses for one task, then flag what to confirm in the official manual",
+    "cover_mood": "kitchen"
   }
 ]

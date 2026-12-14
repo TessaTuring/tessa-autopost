@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-15",
+  "topic": "Photograph the confusing buttons and symbols on an appliance or remote, have AI explain each one, get step-by-step presses for one task, then flag what to confirm in the official manual",
+  "pillar": "Getting started with AI (where to find it, how to ask, the AI already on your phone)",
+  "cover_mood": "kitchen",
+  "caption": "That little symbol on the washing machine dial? Your phone can explain it. 📸\n\nTake a close photo of the buttons and send it to ChatGPT, Gemini or Meta AI in WhatsApp.\nAsk what each symbol means, then ask for the exact presses for the one job you need.\nFinish by asking what to double-check in the official manual, so a misread symbol never trips you up.\n\nSave this for the next time a remote or dial has you stumped. 🔖\nMy free guide, 10 AI Shortcuts, is waiting for you at the link in bio.\n\n#aiforbeginners #plainenglishai #techtips #chatgpttips #everydayai",
+  "images": [
+    "drafts/2026-12-15/01.jpg",
+    "drafts/2026-12-15/02.jpg",
+    "drafts/2026-12-15/03.jpg",
+    "drafts/2026-12-15/04.jpg",
+    "drafts/2026-12-15/05.jpg",
+    "drafts/2026-12-15/06.jpg",
+    "drafts/2026-12-15/07.jpg",
+    "drafts/2026-12-15/08.jpg"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Confusing buttons? Snap a photo and ask",
+      "subtitle": "Remotes, dials and symbols, explained"
+    },
+    {
+      "type": "text",
+      "kicker": "The problem",
+      "title": "Little symbols, and the manual is long gone",
+      "body": "The new washing machine, the heating dial, the TV remote. The symbols mean nothing and the booklet went out with the box. Your phone camera and a free AI app can help.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "Step 1",
+      "title": "Send the AI a photo of the buttons",
+      "body": "Open ChatGPT, Gemini, or Meta AI in WhatsApp. Tap the plus sign or camera icon next to the message box. Take a clear, close photo of the controls, then type the prompt on the next slide.",
+      "prompt": ""
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 2",
+      "title": "Ask what every symbol means",
+      "body": "Copy this, fill in the brackets, and send it with your photo.",
+      "prompt": "This is a photo of the controls on my [washing machine / heating / TV remote]. Model: [name, if it is on the label]. Go through each button and symbol you can see, left to right, and tell me in plain English what it does. Say so if you cannot read one clearly."
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 3",
+      "title": "Get the exact presses for one job",
+      "body": "Now ask for the one thing you actually want to do.",
+      "prompt": "Using the same photo, tell me exactly which buttons to press, in order, to [wash a wool jumper on a gentle cycle / set the heating to come on at 7am]. One step per line. After each step, tell me what I should see on the display."
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 4",
+      "title": "Ask what to double-check",
+      "body": "AI can misread a small symbol, so finish with this.",
+      "prompt": "Which of your answers are you least sure about? List anything I should confirm in the official manual or on the maker's website before I try it, especially anything to do with safety or settings that are hard to undo."
+    },
+    {
+      "type": "text",
+      "kicker": "Tip",
+      "title": "Photograph the model sticker too",
+      "body": "Most appliances have a sticker with the model number, often inside the door or on the back. Send that photo too. Then look up the free manual on the maker's own website to confirm the steps.",
+      "prompt": ""
+    },
+    {
+      "type": "cta",
+      "kicker": "Save this",
+      "title": "Save it for the next mystery button",
+      "body": "Save this post so the prompts are handy next time. For more simple tricks like this one, grab my free guide, 10 AI Shortcuts, from the link in bio.",
+      "prompt": ""
+    }
+  ]
+}
