@@ -358,5 +358,20 @@
     "date": "2026-12-13",
     "topic": "Evening question: when an AI answer surprises you, do you look it up somewhere else or ask someone you trust to double-check it",
     "source": "claude-pm"
+  },
+  {
+    "date": "2026-12-15",
+    "topic": "Talk, then listen",
+    "source": "library"
+  },
+  {
+    "date": "2026-12-15",
+    "topic": "Morning voice brain dump: say your day out loud to AI while the coffee brews, have it ask two questions first, then get a short ordered list plus what to take when you leave",
+    "source": "claude-am"
+  },
+  {
+    "date": "2026-12-15",
+    "topic": "Evening question: when looking something up on your phone, do you type it out or tap the microphone and say it out loud",
+    "source": "claude-pm"
   }
 ]
