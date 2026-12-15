@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-16",
+  "slot": "am",
+  "topic": "Photograph a health insurance Explanation of Benefits letter and have AI lay out each service, charge, insurer payment and possible amount owed in a table, then say which numbers to match against a later bill",
+  "text": "When an insurance letter says \"This is not a bill\" and it's a wall of numbers, snap a photo and paste this into ChatGPT:\n\nRead this Explanation of Benefits from [insurer]. Make a table of each service, what was charged, what insurance paid and what I may owe. Then tell me which line to match against a bill later.\n\nTap the plus or paperclip to add the photo, and cover your member number first. Do you keep these papers or toss them?",
+  "source": "claude"
+}

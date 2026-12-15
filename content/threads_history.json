@@ -373,5 +373,20 @@
     "date": "2026-12-15",
     "topic": "Evening question: when looking something up on your phone, do you type it out or tap the microphone and say it out loud",
     "source": "claude-pm"
+  },
+  {
+    "date": "2026-12-16",
+    "topic": "If they say no",
+    "source": "library"
+  },
+  {
+    "date": "2026-12-16",
+    "topic": "Photograph a health insurance Explanation of Benefits letter and have AI lay out each service, charge, insurer payment and possible amount owed in a table, then say which numbers to match against a later bill",
+    "source": "claude-am"
+  },
+  {
+    "date": "2026-12-16",
+    "topic": "Evening question: when a form needs filling in, do you prefer the paper copy and a pen or doing it online on a screen",
+    "source": "claude-pm"
   }
 ]
