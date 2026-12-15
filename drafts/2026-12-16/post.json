@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-16",
+  "topic": "Photograph a pile of opened mail, have AI sort it into act on, file or recycle with deadlines listed earliest first, then get next steps and a list of what to double-check",
+  "pillar": "Letters, forms and paperwork made plain (general help only, never legal or financial advice)",
+  "cover_mood": "sofa",
+  "caption": "That pile of mail on the counter? One photo can sort it 📬\n\nOpen your letters, lay them flat and cover any account or ID numbers.\nTake one photo and ask ChatGPT to sort everything into act on, file or recycle, with every deadline listed earliest first.\nThen ask for one small next step for each, and have it flag anything blurry, missing or suspicious so you can check it with the sender directly.\n\nSave this for your next mail day 🔖\nThe free guide, 10 AI Shortcuts, is waiting for you in my bio.\nThe AI Made Simple 7-day guided workbook is linked there too, if you'd like to practice step by step.\n\n#paperworkhelp #chatgptforbeginners #plainenglishai #homeorganization #aitipsforadults",
+  "images": [
+    "drafts/2026-12-16/01.jpg",
+    "drafts/2026-12-16/02.jpg",
+    "drafts/2026-12-16/03.jpg",
+    "drafts/2026-12-16/04.jpg",
+    "drafts/2026-12-16/05.jpg",
+    "drafts/2026-12-16/06.jpg",
+    "drafts/2026-12-16/07.jpg"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Sort a whole pile of mail with one photo",
+      "subtitle": "See what needs you first, and by when"
+    },
+    {
+      "type": "text",
+      "kicker": "The pile",
+      "title": "That stack of letters on the counter",
+      "body": "Bills, renewal notices, appointment letters and flyers all mixed together. One photo can turn the stack into a short list of what needs you, and by when.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "Step 1",
+      "title": "Lay it out and take one photo",
+      "body": "Open each letter and spread the pages flat. Cover account numbers and ID numbers with a sticky note. Take one clear photo from above. In ChatGPT, tap the + button to add it.",
+      "prompt": ""
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 2",
+      "title": "Ask for three simple piles",
+      "body": "Paste this under your photo and fill in the brackets.",
+      "prompt": "Here is a photo of my mail from [this week]. For each item, tell me who sent it and what it is in one plain sentence. Sort them into: act on, keep and file, or okay to recycle. Then list every date or deadline you can see, earliest first."
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 3",
+      "title": "Get the next small step for each",
+      "body": "Send this as a follow-up in the same chat.",
+      "prompt": "For each item in the act on group, give me one small next step I can do today. Flag anything you were unsure about, such as a blurry date, a missing page, or a letter that looks like it could be a scam."
+    },
+    {
+      "type": "text",
+      "kicker": "Before you recycle",
+      "title": "Check the flagged ones yourself",
+      "body": "Read the originals of anything flagged. If a letter seems off, call the sender using the number on your card or its official website. Keep passwords and account numbers out of the chat.",
+      "prompt": ""
+    },
+    {
+      "type": "cta",
+      "kicker": "Save this one",
+      "title": "Keep it for your next mail day",
+      "body": "Save this post so the prompts are ready when the pile grows. For more easy tricks, grab the free guide, 10 AI Shortcuts, from the link in bio.",
+      "prompt": ""
+    }
+  ]
+}
