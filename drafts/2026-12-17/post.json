@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-17",
+  "topic": "Split shared holiday costs with family: photograph the receipts, have AI build a who-paid-what tally, work out a fair split with as few payments as possible, check the numbers, then draft a friendly group text",
+  "pillar": "Money and household admin (bills, budgets, subscriptions; general tips only, never financial advice)",
+  "cover_mood": "kitchen",
+  "caption": "Who paid for the turkey again? 🦃🧾\n\nSnap a photo of the shared holiday receipts and let ChatGPT, Claude or Gemini build a simple who-paid-what list.\nThen ask it for a fair split with as few payments as possible, plus the working so you can check it.\nDouble-check every amount against the paper receipt, and keep card and bank numbers out of the chat.\nLast step: a short, friendly message for the family group text.\n\nSave this for the next time costs get shared 📌\nWant more easy tricks? The free guide, 10 AI Shortcuts, is waiting in my bio.\n\n#householdadmin #holidayplanning #familybudget #aiforbeginners #chatgpttips",
+  "images": [
+    "drafts/2026-12-17/01.jpg",
+    "drafts/2026-12-17/02.jpg",
+    "drafts/2026-12-17/03.jpg",
+    "drafts/2026-12-17/04.jpg",
+    "drafts/2026-12-17/05.jpg",
+    "drafts/2026-12-17/06.jpg",
+    "drafts/2026-12-17/07.jpg",
+    "drafts/2026-12-17/08.jpg"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Who owes what? Let AI sort shared holiday costs",
+      "subtitle": "Snap the receipts, get a fair split"
+    },
+    {
+      "type": "text",
+      "kicker": "The tricky bit",
+      "title": "Shared holiday costs pile up fast",
+      "body": "One sibling buys the turkey, another pays for the tree, someone covers the gift for Grandma. Weeks later nobody remembers who paid what. A few photos and three prompts can sort it out.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "Step 1",
+      "title": "Snap the receipts first",
+      "body": "Lay the receipts flat and take a photo. In ChatGPT, Claude or Gemini, tap the plus or paperclip icon to add it. Cover any card numbers first. For costs with no receipt, tap the microphone and say them.",
+      "prompt": ""
+    },
+    {
+      "type": "prompt",
+      "kicker": "Prompt 1",
+      "title": "Build the who-paid-what list",
+      "body": "Send this with your receipt photos. Fill in the names and what each person bought.",
+      "prompt": "These are receipts for shared holiday costs. Make a table with the item, the amount and who paid. [Name] paid for [items]. [Name] paid for [items]. Ask me about anything you cannot read. Then show the grand total and each person's total."
+    },
+    {
+      "type": "prompt",
+      "kicker": "Prompt 2",
+      "title": "Work out a fair split",
+      "body": "Add how many households are sharing and any costs one person is covering alone.",
+      "prompt": "Split the grand total equally between [number] households. [Name] is covering [item] alone, so leave that out of the split. Show who owes whom and how much, using as few payments as possible. Show the maths step by step so I can check it."
+    },
+    {
+      "type": "text",
+      "kicker": "Before you share it",
+      "title": "Check the numbers yourself",
+      "body": "AI can misread a faded or blurry receipt. Compare each amount with the paper copy and add up the totals on a calculator. Keep bank details and account numbers out of the chat.",
+      "prompt": ""
+    },
+    {
+      "type": "prompt",
+      "kicker": "Prompt 3",
+      "title": "Write the friendly family message",
+      "body": "Once the numbers check out, get a short, kind message ready for the family group chat.",
+      "prompt": "Write a short, warm group text sharing this summary with the family. Thank everyone for chipping in, list who sends money to whom and how much, keep the tone light, and leave out any bank details. Keep it under 80 words."
+    },
+    {
+      "type": "cta",
+      "kicker": "Keep this one handy",
+      "title": "Save it for the next shared bill",
+      "body": "Save this post for the next family get-together or group gift. For more simple tricks like this, grab the free guide, 10 AI Shortcuts, from the link in bio.",
+      "prompt": ""
+    }
+  ]
+}
