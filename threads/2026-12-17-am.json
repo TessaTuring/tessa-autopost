@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-17",
+  "slot": "am",
+  "topic": "Photograph a pile of holiday shopping receipts and have AI make a table of return deadlines sorted earliest first, using only what's printed and flagging receipts with no policy shown",
+  "text": "Got a pile of holiday receipts? Spread them on the table, take one photo, and add it in ChatGPT, Claude or Gemini with the plus button. Then paste:\n\nMake a table of these receipts with the store, item, date and last day to return. Use only what's printed, and write \"check store\" where no policy shows.\n\nAsk it to sort by earliest deadline, and fold over any card numbers first.\n\nDo your gift receipts end up in your wallet or a kitchen drawer?",
+  "source": "claude"
+}

@@ -388,5 +388,20 @@
     "date": "2026-12-16",
     "topic": "Evening question: when a form needs filling in, do you prefer the paper copy and a pen or doing it online on a screen",
     "source": "claude-pm"
+  },
+  {
+    "date": "2026-12-17",
+    "topic": "Downsizing, step by step",
+    "source": "library"
+  },
+  {
+    "date": "2026-12-17",
+    "topic": "Photograph a pile of holiday shopping receipts and have AI make a table of return deadlines sorted earliest first, using only what's printed and flagging receipts with no policy shown",
+    "source": "claude-am"
+  },
+  {
+    "date": "2026-12-17",
+    "topic": "Evening question: which household money chore you'd most like a patient helper for as the year ends, keeping tabs on subscriptions or putting together a simple budget for the new year",
+    "source": "claude-pm"
   }
 ]
