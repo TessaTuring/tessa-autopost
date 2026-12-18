@@ -403,5 +403,20 @@
     "date": "2026-12-17",
     "topic": "Evening question: which household money chore you'd most like a patient helper for as the year ends, keeping tabs on subscriptions or putting together a simple budget for the new year",
     "source": "claude-pm"
+  },
+  {
+    "date": "2026-12-18",
+    "topic": "A trip with rest built in",
+    "source": "library"
+  },
+  {
+    "date": "2026-12-18",
+    "topic": "Before a doctor's appointment, talk through what's been going on by voice, have AI ask questions one at a time, then get a short timeline and your top questions to show at the visit",
+    "source": "claude-am"
+  },
+  {
+    "date": "2026-12-18",
+    "topic": "Evening question: setting up a new phone or tablet received as a holiday gift yourself, or waiting for a family member to sit with you and help",
+    "source": "claude-pm"
   }
 ]

@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-18",
+  "slot": "am",
+  "topic": "Before a doctor's appointment, talk through what's been going on by voice, have AI ask questions one at a time, then get a short timeline and your top questions to show at the visit",
+  "text": "If you have a doctor's appointment today, open ChatGPT, tap the microphone and talk through what's been going on, in any order.\n\n\"Before my appointment about [reason], ask me questions one at a time, then write a short timeline and the [number] questions I most want answered.\"\n\nShow the list on your phone when the visit starts, and keep insurance numbers out of the chat.\n\nDo you usually bring a written list to appointments?",
+  "source": "claude"
+}
