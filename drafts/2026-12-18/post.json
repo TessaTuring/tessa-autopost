@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-18",
+  "topic": "AI tools worth trying if you're one of the empty nesters",
+  "pillar": "AI tool picks for one kind of person",
+  "cover_mood": "graphic",
+  "caption": "The house is quieter. Here are 4 AI tools for the extra time 🌿\n\nChatGPT helps you plan a new hobby or trip, and you can talk to it with the microphone.\nPerplexity finds local classes and groups and shows where the answer came from.\nGoogle Lens tells you what that plant is, and Canva makes the flyer for your new book club.\nSlide 6 has a prompt where the AI asks you questions first, so the ideas fit your life.\n\nPlease check each tool's current pricing and privacy settings before you sign up.\n\nSave this for a quiet afternoon 📌\nMy free guide, 10 AI Shortcuts, is linked in bio.\nThe AI Made Simple 7-day guided workbook is linked there too, if you'd like to practice step by step.\n\n#emptynesters #aiforbeginners #plainenglishai #newhobbies #techtips",
+  "images": [
+    "drafts/2026-12-18/01.jpg",
+    "drafts/2026-12-18/02.jpg",
+    "drafts/2026-12-18/03.jpg",
+    "drafts/2026-12-18/04.jpg",
+    "drafts/2026-12-18/05.jpg",
+    "drafts/2026-12-18/06.jpg",
+    "drafts/2026-12-18/07.jpg"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "4 AI tools for empty nesters with more free time",
+      "subtitle": "Learn, explore and get together",
+      "kicker": "AI tools for empty nesters"
+    },
+    {
+      "type": "text",
+      "kicker": "ChatGPT",
+      "title": "Plan the next chapter, one idea at a time",
+      "body": "Tap the microphone and talk about what you would like more of now, like travel, a hobby or seeing friends. Ask for a simple plan with one small step each week.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "Perplexity",
+      "title": "Find local classes and groups, with sources",
+      "body": "Ask about evening classes, volunteering or walking groups near you. It shows the sources it used, so you can open them and check the dates and details yourself.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "Google Lens",
+      "title": "Identify plants and translate signs on the go",
+      "body": "Open Lens and point your phone camera at a plant in the garden, a label in a shop or a sign on a trip to find out what it is or read it in your language.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "Canva",
+      "title": "Make a flyer for a club or get-together",
+      "body": "Starting a book club or a neighborhood coffee morning? Use Canva to put together a simple flyer or invitation you can print or share in a group chat.",
+      "prompt": ""
+    },
+    {
+      "type": "prompt",
+      "kicker": "Try this today",
+      "title": "Let the AI ask you questions first",
+      "body": "Paste this into ChatGPT, Claude or Gemini. Tap the microphone to answer by voice. Keep account numbers and personal ID details out of the chat.",
+      "prompt": "My children have moved out and I have more free time. Ask me 5 short questions first, one at a time, about what I enjoy, my budget and my week. Then suggest 3 things to try near [your town], each with one easy first step."
+    },
+    {
+      "type": "cta",
+      "kicker": "Save this",
+      "title": "Save this for your next free afternoon",
+      "body": "Grab my free guide, 10 AI Shortcuts, with the link in bio.",
+      "prompt": ""
+    }
+  ]
+}
