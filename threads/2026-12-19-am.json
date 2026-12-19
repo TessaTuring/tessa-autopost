@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-19",
+  "slot": "am",
+  "topic": "Practicing a short holiday dinner toast: have AI list what makes a warm one-minute toast, grade your draft against that list, then say it out loud using the microphone",
+  "text": "If you've been asked to say a few words at a holiday dinner, a quick practice with your morning coffee helps.\n\nI'm giving a short toast at [occasion] for [who]. List 4 things that make a warm one-minute toast, then grade my draft against them and suggest one fix for anything vague or long: [draft]\n\nWhen it reads well, tap the microphone and say it aloud twice.\n\nWho gives the toast at your holiday table?",
+  "source": "claude"
+}
