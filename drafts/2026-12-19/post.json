@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-19",
+  "topic": "Photograph the rule booklet of a new board game, have AI explain it in plain English, walk through a practice turn, get a kid-friendly way to teach it, then flag which rules to check in the booklet",
+  "pillar": "Home, family and everyday life (meals, trips, gifts, grandkids, celebrations)",
+  "cover_mood": "sofa",
+  "caption": "New board game under the tree and nobody wants to read 12 pages of rules? 🎲\n\nSnap a photo of each page of the booklet and send them to ChatGPT, Claude, Gemini or Meta AI.\nAsk for the goal, the setup and a turn in plain English.\nThen have it walk you through a practice game and give you a 1-minute way to explain it to the grandkids.\nLast step: ask which rules it is least sure about, and check those lines in the booklet.\n\nSave this for the next game night 📌\nWant more easy tricks like this? My free guide, 10 AI Shortcuts, is at the link in bio.\n\n#familygamenight #grandparentlife #aiforbeginners #chatgpttips #holidayswithfamily",
+  "images": [
+    "drafts/2026-12-19/01.jpg",
+    "drafts/2026-12-19/02.jpg",
+    "drafts/2026-12-19/03.jpg",
+    "drafts/2026-12-19/04.jpg",
+    "drafts/2026-12-19/05.jpg",
+    "drafts/2026-12-19/06.jpg",
+    "drafts/2026-12-19/07.jpg",
+    "drafts/2026-12-19/08.jpg"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "New board game, no clue how to play? Snap the rules",
+      "subtitle": "Teach the grandkids in a few minutes"
+    },
+    {
+      "type": "text",
+      "kicker": "The situation",
+      "title": "The box is open and everyone wants to play",
+      "body": "The rule booklet is long and the print is tiny. Your phone camera and a free AI tool like ChatGPT can turn those pages into plain English while the kids set out the pieces.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "Step 1",
+      "title": "Take a photo of each page of the rules",
+      "body": "In ChatGPT, tap the plus sign next to the message box, then Camera. Use good light and keep each page flat. Gemini and Meta AI work the same way. Send all the photos in one message.",
+      "prompt": ""
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 2",
+      "title": "Get the rules in plain English",
+      "body": "Paste this in with your photos.",
+      "prompt": "These photos are the rules for a board game called [game name]. Explain how to play in plain English: the goal, the setup, what happens on a turn, and how someone wins. Keep it short. Tell me if any photo is blurry or a page seems missing."
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 3",
+      "title": "Try a practice game first",
+      "body": "This shows you how a real turn plays out, one step at a time.",
+      "prompt": "Walk me through a practice game of [game name] with [number] players, one turn at a time. Say what each player does and why. Stop after each turn and wait until I type next."
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 4",
+      "title": "Get a simple way to teach it out loud",
+      "body": "Handy when the players are young or brand new to the game.",
+      "prompt": "I am teaching this game to [ages, e.g. a 6 and a 9 year old]. Give me a 1-minute way to explain it out loud, plus a few simple changes that make it easier for young players. Label which are official rules and which are house rules."
+    },
+    {
+      "type": "text",
+      "kicker": "Before you play",
+      "title": "Ask it what to double-check",
+      "body": "AI can misread a photo. Type: Which rules are you least sure about, and which page should I check? Then read those lines in the booklet yourself.",
+      "prompt": ""
+    },
+    {
+      "type": "cta",
+      "kicker": "Keep this handy",
+      "title": "Save this for the next game night",
+      "body": "Save this post so it is ready when the next new game comes out of the wrapping. For more simple tricks, grab my free guide, 10 AI Shortcuts, from the link in bio.",
+      "prompt": ""
+    }
+  ]
+}
