@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-20",
+  "topic": "Privacy check before uploading a photo of paperwork: black out personal numbers with the phone's markup pen, ask the AI to confirm nothing private is still readable, then ask your real question",
+  "pillar": "Staying safe and confident with AI (suspicious messages, privacy, double-checking answers)",
+  "cover_mood": "phone",
+  "caption": "Before you snap that bill and send it to AI, give it a 2-minute privacy check 🔒\n\nUse your phone's markup pen to black out account numbers, ID numbers, signatures and barcodes.\nThen ask the AI to tell you if it can still read anything private.\nOnce it comes back clean, ask your real question.\n\nSave this for the next time you photograph a letter or bill 📌\nMy free guide, 10 AI Shortcuts, is waiting for you at the link in bio.\n\n#aiforbeginners #onlineprivacy #chatgpttips #staysafeonline #techmadeeasy",
+  "images": [
+    "drafts/2026-12-20/01.jpg",
+    "drafts/2026-12-20/02.jpg",
+    "drafts/2026-12-20/03.jpg",
+    "drafts/2026-12-20/04.jpg",
+    "drafts/2026-12-20/05.jpg",
+    "drafts/2026-12-20/06.jpg",
+    "drafts/2026-12-20/07.jpg",
+    "drafts/2026-12-20/08.jpg"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Cover these before you upload a photo to AI",
+      "subtitle": "A quick privacy check for any document"
+    },
+    {
+      "type": "text",
+      "kicker": "Why it matters",
+      "title": "Photos of paperwork show more than you think",
+      "body": "A photo of a bill or letter can show your account number, address, date of birth, signature and barcodes. The AI only needs the words you have a question about.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "Step 1",
+      "title": "Black out the private bits on your phone first",
+      "body": "Open the photo, tap Edit, then the markup pen. Pick the solid black pen at its thickest and cover account and ID numbers, signatures and barcodes. Highlighters can be see-through.",
+      "prompt": ""
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 2",
+      "title": "Ask the AI to check your covering job",
+      "body": "In ChatGPT, Claude or Gemini, tap the plus or paperclip button to add the covered photo, then paste this:",
+      "prompt": "Before you answer anything, look closely at this photo. List any account numbers, ID numbers, passwords, signatures, barcodes or QR codes you can still read, even partly. If you find any, stop there so I can cover them and send a new photo."
+    },
+    {
+      "type": "text",
+      "kicker": "If something shows",
+      "title": "Delete that chat and start fresh",
+      "body": "If the AI can still read a number, delete the chat, cover the photo again with a thicker line and open a new chat. Then run the check once more.",
+      "prompt": ""
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 3",
+      "title": "Now ask your real question",
+      "body": "Once the photo comes back clean, paste this in the same chat and fill in the brackets.",
+      "prompt": "I have covered my personal details on purpose, so please don't ask me for them. Using only what you can see, explain [what this letter is asking me to do] in plain English, and list anything I should confirm with [the company or office]."
+    },
+    {
+      "type": "text",
+      "kicker": "Good to know",
+      "title": "Some questions belong on the phone",
+      "body": "Keep passwords and full card numbers out of every chat. For anything about your own account, call the company on the number printed on your card or listed on its official website.",
+      "prompt": ""
+    },
+    {
+      "type": "cta",
+      "kicker": "Save this",
+      "title": "Save it for the next letter you photograph",
+      "body": "Want more simple tricks like this? Grab my free guide, 10 AI Shortcuts, with the link in bio.",
+      "prompt": ""
+    }
+  ]
+}

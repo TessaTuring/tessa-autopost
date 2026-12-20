@@ -198,5 +198,10 @@
     "date": "2026-12-19",
     "topic": "Photograph the rule booklet of a new board game, have AI explain it in plain English, walk through a practice turn, get a kid-friendly way to teach it, then flag which rules to check in the booklet",
     "cover_mood": "sofa"
+  },
+  {
+    "date": "2026-12-20",
+    "topic": "Privacy check before uploading a photo of paperwork: black out personal numbers with the phone's markup pen, ask the AI to confirm nothing private is still readable, then ask your real question",
+    "cover_mood": "phone"
   }
 ]
