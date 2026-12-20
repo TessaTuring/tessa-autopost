@@ -1,0 +1,6 @@
+{
+  "date": "2026-12-20",
+  "topic": "Tell it once",
+  "text": "If you keep retyping the same details, like your budget or who you cook for, save them in the AI's settings once. ChatGPT calls it custom instructions and Claude calls it personal preferences. Write something like:\n\nI live in [place], cook for [people], avoid [foods], and like short answers with steps.\n\nEvery new chat starts with it. What detail do you find yourself repeating most?",
+  "source": "library"
+}

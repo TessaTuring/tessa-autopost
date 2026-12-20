@@ -433,5 +433,20 @@
     "date": "2026-12-19",
     "topic": "Evening question: when younger family visit over the holidays, do they show you something new on your phone, or do you teach them a thing or two",
     "source": "claude-pm"
+  },
+  {
+    "date": "2026-12-20",
+    "topic": "Tell it once",
+    "source": "library"
+  },
+  {
+    "date": "2026-12-20",
+    "topic": "Screenshot an online shop found through a social media ad and have AI point out signs of a fake store, then list four things to check yourself before paying and where to check each",
+    "source": "claude-am"
+  },
+  {
+    "date": "2026-12-20",
+    "topic": "Evening question: when a shopping site offers to save your card details for next time, do you let it or type them in fresh each time",
+    "source": "claude-pm"
   }
 ]
