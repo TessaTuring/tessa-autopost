@@ -448,5 +448,20 @@
     "date": "2026-12-20",
     "topic": "Evening question: when a shopping site offers to save your card details for next time, do you let it or type them in fresh each time",
     "source": "claude-pm"
+  },
+  {
+    "date": "2026-12-21",
+    "topic": "The week, said out loud",
+    "source": "library"
+  },
+  {
+    "date": "2026-12-21",
+    "topic": "Before sending Christmas Day plans to the family group chat, paste the draft into AI and have it list the questions people would reply with because a detail is missing, then get a tidied version",
+    "source": "claude-am"
+  },
+  {
+    "date": "2026-12-21",
+    "topic": "Evening question: holiday greetings this week, one cheerful message to the family group chat or a short personal text to each person",
+    "source": "claude-pm"
   }
 ]
