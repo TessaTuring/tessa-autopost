@@ -203,5 +203,10 @@
     "date": "2026-12-20",
     "topic": "Privacy check before uploading a photo of paperwork: black out personal numbers with the phone's markup pen, ask the AI to confirm nothing private is still readable, then ask your real question",
     "cover_mood": "phone"
+  },
+  {
+    "date": "2026-12-21",
+    "topic": "Photograph the holiday cards and letters you received, have AI list each sender and their news, draft a short personal reply to each, then flag any names or details to check against the originals",
+    "cover_mood": "sofa"
   }
 ]

@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-21",
+  "topic": "Photograph the holiday cards and letters you received, have AI list each sender and their news, draft a short personal reply to each, then flag any names or details to check against the originals",
+  "pillar": "Email, texts and staying in touch (replies, family group chats, thank-you notes)",
+  "cover_mood": "sofa",
+  "caption": "That pile of holiday cards on the counter? You can answer every one this week. 💌\n\nLay a few open cards on the table and take one photo.\nAsk ChatGPT, Claude or Gemini to list who sent each one and the news they shared.\nThen have it draft a short, warm reply for each person, with a line of your own news.\nLast step: ask it to flag any names it wasn't sure about, and check those against the cards.\n\nSave this so it's ready when the next card arrives. 📌\nThe free guide, 10 AI Shortcuts, is in my bio.\n\n#holidaycards #stayingintouch #chatgptforbeginners #aitips #plainenglishai",
+  "images": [
+    "drafts/2026-12-21/01.jpg",
+    "drafts/2026-12-21/02.jpg",
+    "drafts/2026-12-21/03.jpg",
+    "drafts/2026-12-21/04.jpg",
+    "drafts/2026-12-21/05.jpg",
+    "drafts/2026-12-21/06.jpg",
+    "drafts/2026-12-21/07.jpg"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "A stack of holiday cards? Reply to them all tonight",
+      "subtitle": "Snap one photo, get warm personal replies"
+    },
+    {
+      "type": "text",
+      "kicker": "The problem",
+      "title": "The cards came in. The replies are waiting.",
+      "body": "A cousin with a new grandbaby, a friend who moved, a neighbor's long letter. You want to answer each one with something personal, and the pile keeps growing.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "Step 1",
+      "title": "Take one photo of a few open cards",
+      "body": "Lay 3 or 4 open on a table. Cover any street addresses with a sticky note first. In ChatGPT, tap the plus sign or camera icon to add the photo.",
+      "prompt": ""
+    },
+    {
+      "type": "prompt",
+      "kicker": "Prompt 1",
+      "title": "Get a list of who shared what",
+      "body": "Send this along with your photo.",
+      "prompt": "These are holiday cards I received. For each one, list who it's from and any news they shared, like a move, a new baby or a trip. If the handwriting is hard to read, give your best guess with a question mark."
+    },
+    {
+      "type": "prompt",
+      "kicker": "Prompt 2",
+      "title": "Draft a short reply for each person",
+      "body": "Prefer talking? Tap the microphone and say your own news out loud.",
+      "prompt": "Now write a short, warm reply to each person, 3 or 4 sentences. Mention their news by name. Add one line of my own news: [your news, like a new hobby or a family visit]. Keep it plain and friendly, the way I'd write in a card."
+    },
+    {
+      "type": "prompt",
+      "kicker": "Prompt 3",
+      "title": "Ask what to double-check",
+      "body": "Handwriting gets misread. Check each flagged item against the card before you copy the reply out.",
+      "prompt": "Before I send these, list every name, place and piece of news you were not fully sure about, and say which card it came from, so I can check it against the original."
+    },
+    {
+      "type": "cta",
+      "kicker": "Keep this handy",
+      "title": "Save this for the next stack of cards",
+      "body": "Save this post so it's ready when more cards arrive. For more simple tricks, grab the free guide, 10 AI Shortcuts, from the link in bio.",
+      "prompt": ""
+    }
+  ]
+}
