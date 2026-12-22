@@ -463,5 +463,20 @@
     "date": "2026-12-21",
     "topic": "Evening question: holiday greetings this week, one cheerful message to the family group chat or a short personal text to each person",
     "source": "claude-pm"
+  },
+  {
+    "date": "2026-12-22",
+    "topic": "Getting started: when your first AI question feels hard to word, have the AI rewrite it more clearly, ask you for missing details one at a time, then answer in short numbered steps",
+    "source": "claude"
+  },
+  {
+    "date": "2026-12-22",
+    "topic": "Morning coffee word check: ask AI to explain a term you keep hearing on the news in plain English, then have it quiz you with one question to make sure it landed",
+    "source": "claude-am"
+  },
+  {
+    "date": "2026-12-22",
+    "topic": "Evening question: the very first thing you'd want to ask AI, like something for the garden or a word you keep hearing on the news",
+    "source": "claude-pm"
   }
 ]

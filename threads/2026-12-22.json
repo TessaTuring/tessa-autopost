@@ -1,0 +1,6 @@
+{
+  "date": "2026-12-22",
+  "topic": "Getting started: when your first AI question feels hard to word, have the AI rewrite it more clearly, ask you for missing details one at a time, then answer in short numbered steps",
+  "text": "If your first AI question feels hard to word, like how to get the photos off your old phone, you can let the AI sort out the wording for you.\n\nRewrite my question so it's clearer, then ask me one at a time for any details you need. Answer in short numbered steps. My question: [your question]\n\nYou can tap the microphone to answer out loud, and keep passwords out of the chat.\n\nWhich phone do you have, iPhone or Android?",
+  "source": "claude"
+}
