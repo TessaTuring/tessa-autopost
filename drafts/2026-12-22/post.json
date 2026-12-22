@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-22",
+  "topic": "Fix a first AI answer by typing a short follow-up in the same chat: make it simpler, fit it to your situation, and ask what to double-check",
+  "pillar": "Getting started with AI (where to find it, how to ask, the AI already on your phone)",
+  "cover_mood": "phone",
+  "caption": "Got an AI answer that missed the mark? Type one more line. 💬\n\nThe AI remembers what you asked earlier in the same chat.\nAsk it to make the answer shorter and simpler.\nTell it what is different on your end, like the phone you use.\nThen ask which parts you should double-check before acting on it.\n\nSave this so the three follow-ups are there when you need them. 📌\nMy free guide, 10 AI Shortcuts, is in the link in bio.\n\n#aiforbeginners #chatgpttips #plainenglishai #techmadesimple #learnai",
+  "images": [
+    "drafts/2026-12-22/01.jpg",
+    "drafts/2026-12-22/02.jpg",
+    "drafts/2026-12-22/03.jpg",
+    "drafts/2026-12-22/04.jpg",
+    "drafts/2026-12-22/05.jpg",
+    "drafts/2026-12-22/06.jpg",
+    "drafts/2026-12-22/07.jpg"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Your first AI answer can be fixed in one line",
+      "subtitle": "Three follow-ups worth keeping handy"
+    },
+    {
+      "type": "text",
+      "kicker": "The idea",
+      "title": "Keep talking in the same chat",
+      "body": "The AI remembers what you asked a moment ago in that chat. Type a short follow-up underneath its answer and it reworks the same answer for you.",
+      "prompt": ""
+    },
+    {
+      "type": "prompt",
+      "kicker": "Follow-up 1",
+      "title": "When the answer is too long",
+      "body": "Type this right under the answer. Fill in the number of steps you would like.",
+      "prompt": "Please make that shorter and simpler. Use plain everyday words, put it in numbered steps, and keep it to [5] steps or fewer."
+    },
+    {
+      "type": "prompt",
+      "kicker": "Follow-up 2",
+      "title": "When it does not fit your situation",
+      "body": "Tell it what is different on your end. Small details like the type of phone change the steps a lot.",
+      "prompt": "Thanks. A detail I should add: I am using [an iPhone / an Android phone / a laptop] and [what is different, for example I cannot see that button]. Please redo the steps for my situation."
+    },
+    {
+      "type": "prompt",
+      "kicker": "Follow-up 3",
+      "title": "When you want to be sure",
+      "body": "Ask this before you act on anything important. It points you to the parts worth checking yourself.",
+      "prompt": "Which parts of your answer are you least sure about? List anything I should double-check, and tell me where to check it, such as an official website or the company itself."
+    },
+    {
+      "type": "text",
+      "kicker": "Tip",
+      "title": "Say your follow-up out loud",
+      "body": "Tap the microphone icon in the chat box and speak your follow-up. Keep account numbers, passwords and ID numbers out of every chat.",
+      "prompt": ""
+    },
+    {
+      "type": "cta",
+      "kicker": "Keep this handy",
+      "title": "Save these three follow-ups",
+      "body": "Save this post for the next time an answer misses the mark. For more simple tricks, grab my free guide, 10 AI Shortcuts, from the link in bio.",
+      "prompt": ""
+    }
+  ]
+}
