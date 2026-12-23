@@ -478,5 +478,20 @@
     "date": "2026-12-22",
     "topic": "Evening question: the very first thing you'd want to ask AI, like something for the garden or a word you keep hearing on the news",
     "source": "claude-pm"
+  },
+  {
+    "date": "2026-12-23",
+    "topic": "Photograph a renewal notice, have AI list every printed date with the exact wording, then make an .ics calendar file with a reminder before the main deadline",
+    "source": "claude"
+  },
+  {
+    "date": "2026-12-23",
+    "topic": "Before mailing a filled-in form, photograph every page plus the instruction page and have AI check for blank boxes, missing signatures or dates, and required attachments, listed by page and box",
+    "source": "claude-am"
+  },
+  {
+    "date": "2026-12-23",
+    "topic": "Evening question: with the year wrapping up, do you keep important letters and paperwork in a paper folder or snap a photo of them on your phone to find later",
+    "source": "claude-pm"
   }
 ]
