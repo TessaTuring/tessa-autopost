@@ -213,5 +213,10 @@
     "date": "2026-12-22",
     "topic": "Fix a first AI answer by typing a short follow-up in the same chat: make it simpler, fit it to your situation, and ask what to double-check",
     "cover_mood": "phone"
+  },
+  {
+    "date": "2026-12-23",
+    "topic": "Right after a phone call with a company or office, tap the microphone, talk through what was said, get a dated call record, let AI ask what is missing, then draft a polite confirmation email",
+    "cover_mood": "kitchen"
   }
 ]

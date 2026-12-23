@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-23",
+  "topic": "Right after a phone call with a company or office, tap the microphone, talk through what was said, get a dated call record, let AI ask what is missing, then draft a polite confirmation email",
+  "pillar": "Letters, forms and paperwork made plain (general help only, never legal or financial advice)",
+  "cover_mood": "kitchen",
+  "caption": "Just hung up with an office and already fuzzy on what they promised? 📞\n\nRight after the call, open ChatGPT, Claude or Gemini and tap the microphone.\nTalk through what was said, and it turns your words into a tidy, dated call record.\nIt can ask what you forgot, then draft a short email confirming what was agreed.\nKeep account numbers and passwords out of the chat, and check every detail before you send.\n\nSave this for the next time you are on hold. 📌\nThe free guide, 10 AI Shortcuts, is in my bio.\nThe AI Made Simple 7-day guided workbook is linked there too, if you would like to practice step by step.\n\n#aiforbeginners #paperworkhelp #chatgpttips #lifeadmin #plainenglish",
+  "images": [
+    "drafts/2026-12-23/01.jpg",
+    "drafts/2026-12-23/02.jpg",
+    "drafts/2026-12-23/03.jpg",
+    "drafts/2026-12-23/04.jpg",
+    "drafts/2026-12-23/05.jpg",
+    "drafts/2026-12-23/06.jpg",
+    "drafts/2026-12-23/07.jpg",
+    "drafts/2026-12-23/08.jpg"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Off the phone with an office? Do this next",
+      "subtitle": "Turn a call into a written record"
+    },
+    {
+      "type": "text",
+      "kicker": "The problem",
+      "title": "Phone calls leave no paper trail",
+      "body": "You call the insurer, the council or the doctor's office. Someone promises to sort it out. Two weeks later, the details are fuzzy. A record made right after the call keeps them straight.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "Step 1",
+      "title": "Tap the microphone and just talk",
+      "body": "Open ChatGPT, Claude or Gemini. Tap the microphone icon in the message box and say what happened in your own words. Leave out account numbers, passwords and ID numbers.",
+      "prompt": ""
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 2",
+      "title": "Turn your talk into a call record",
+      "body": "Say this out loud or paste it in, then fill in the brackets with your own words.",
+      "prompt": "I just called [company or office] about [topic]. Here is what happened: [talk it through]. Write a short call record: today's date, the name of the person I spoke to, what they said, what they promised, any deadlines, and my next steps."
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 3",
+      "title": "Let it ask what you forgot",
+      "body": "Send this in the same chat. It catches the small details that are easy to miss.",
+      "prompt": "Look at this call record and ask me up to 3 questions about anything important that is missing or unclear, such as a reference number, a name or a date. Then update the record with my answers."
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 4",
+      "title": "Get a polite confirmation email",
+      "body": "A short email puts what was agreed in writing, so both sides have the same version.",
+      "prompt": "Using this call record, write a short, polite email to [company or office] confirming what we agreed on the phone today. List each promise and date clearly, ask them to reply if anything is wrong, and keep it under 120 words."
+    },
+    {
+      "type": "text",
+      "kicker": "Tip",
+      "title": "Check it, then save it",
+      "body": "Check every name, date and amount against what you heard before you send anything. Then copy the record into your Notes app or an email to yourself titled with the company name and date.",
+      "prompt": ""
+    },
+    {
+      "type": "cta",
+      "kicker": "Keep this handy",
+      "title": "Save this for your next phone call",
+      "body": "Save this post so it is ready next time you hang up. For more simple tricks, grab the free guide, 10 AI Shortcuts, via the link in bio.",
+      "prompt": ""
+    }
+  ]
+}
