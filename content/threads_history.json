@@ -493,5 +493,20 @@
     "date": "2026-12-23",
     "topic": "Evening question: with the year wrapping up, do you keep important letters and paperwork in a paper folder or snap a photo of them on your phone to find later",
     "source": "claude-pm"
+  },
+  {
+    "date": "2026-12-24",
+    "topic": "Gift cards from tomorrow: photograph fronts and backs with numbers covered, have AI make a table of store, amount, expiry or fee wording as printed and how to check each balance",
+    "source": "claude"
+  },
+  {
+    "date": "2026-12-24",
+    "topic": "Christmas Eve morning: have AI write a Gmail search you paste into the search box to pull every holiday order confirmation and receipt into one list, then ask it to tighten the search if extra emails slip in",
+    "source": "claude-am"
+  },
+  {
+    "date": "2026-12-24",
+    "topic": "Evening question: on a quiet Christmas Eve, paying most household bills by check in the mail or by online or automatic payments",
+    "source": "claude-pm"
   }
 ]

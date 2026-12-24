@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-24",
+  "slot": "am",
+  "topic": "Christmas Eve morning: have AI write a Gmail search you paste into the search box to pull every holiday order confirmation and receipt into one list, then ask it to tighten the search if extra emails slip in",
+  "text": "Before any last-minute errands this Christmas Eve, it helps to see your online orders in one place. AI can write a search for Gmail that does it.\n\nWrite a Gmail search to find order confirmations and receipts from [start date] to today, including [store names]. Explain each part simply.\n\nPaste it into Gmail's search box. If junk slips in, tell the AI and ask for a tighter one.\n\nDid you buy more gifts online or in stores this year?",
+  "source": "claude"
+}
