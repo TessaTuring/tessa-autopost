@@ -218,5 +218,10 @@
     "date": "2026-12-23",
     "topic": "Right after a phone call with a company or office, tap the microphone, talk through what was said, get a dated call record, let AI ask what is missing, then draft a polite confirmation email",
     "cover_mood": "kitchen"
+  },
+  {
+    "date": "2026-12-24",
+    "topic": "Photograph your gift receipts and order emails, have AI build one returns list with the earliest deadline first, check what to bring, then draft a polite return request",
+    "cover_mood": "sofa"
   }
 ]

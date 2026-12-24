@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-24",
+  "topic": "Photograph your gift receipts and order emails, have AI build one returns list with the earliest deadline first, check what to bring, then draft a polite return request",
+  "pillar": "Money and household admin (bills, budgets, subscriptions; general tips only, never financial advice)",
+  "cover_mood": "sofa",
+  "caption": "That pile of gift receipts can sort itself into one list 🧾\n\nTake a photo of your receipts and screenshot any online order emails.\nAsk ChatGPT (or Claude, Gemini or Meta AI) to list every item with its last day to return, earliest first.\nThen get a quick checklist of what to bring and a polite message for online returns.\nCover card numbers before you upload, and confirm return rules on the store's own website.\n\nSave this for the week after the holidays 📌\nMy free guide, 10 AI Shortcuts, is waiting for you at the link in bio.\n\n#aitips #holidayreturns #householdadmin #chatgptforbeginners #plainenglishai",
+  "images": [
+    "drafts/2026-12-24/01.jpg",
+    "drafts/2026-12-24/02.jpg",
+    "drafts/2026-12-24/03.jpg",
+    "drafts/2026-12-24/04.jpg",
+    "drafts/2026-12-24/05.jpg",
+    "drafts/2026-12-24/06.jpg",
+    "drafts/2026-12-24/07.jpg",
+    "drafts/2026-12-24/08.jpg"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Returning a gift? Photograph the receipts first",
+      "subtitle": "One list of every return deadline"
+    },
+    {
+      "type": "text",
+      "kicker": "The trick",
+      "title": "Every store has its own return deadline",
+      "body": "After the holidays, receipts, gift slips and order emails pile up. A few photos let AI turn them into one tidy list, with the earliest deadline at the top.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "Step 1",
+      "title": "Snap the receipts, screenshot the emails",
+      "body": "Lay paper receipts flat and take a clear photo. Screenshot online order emails. Cover any card numbers first. In ChatGPT, tap the plus or paperclip icon to add them.",
+      "prompt": ""
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 2",
+      "title": "Build your returns list",
+      "body": "Paste this along with your photos. The AI reads each receipt and lines them up by date.",
+      "prompt": "These are my receipts and order confirmations. Make a table with: store, item, date bought, price and last day to return it. Put the earliest deadline first. If a return window is not shown, write check with store and do not guess."
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 3",
+      "title": "Know what to bring before you go",
+      "body": "Use this for any item on your list. Then confirm the answer on the store's own website or receipt, since policies change.",
+      "prompt": "I want to return [item] to [store]. I have [a gift receipt / the original receipt / an order email]. List what I should bring, the questions to ask at the counter, and what I should confirm on the store's official website first."
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 4",
+      "title": "Returning something bought online?",
+      "body": "This drafts a short, polite message for the store's contact form or email. Keep account numbers and passwords out of the chat.",
+      "prompt": "Write a short, polite message to [store] asking to return [item] bought on [date]. Reason: [too small / duplicate gift / not needed]. Ask how to send it back and how long the refund takes. Keep it under 80 words."
+    },
+    {
+      "type": "text",
+      "kicker": "Tip",
+      "title": "Put the top three dates in your calendar",
+      "body": "Ask the AI for a reminder two days before each of the earliest deadlines, then add them to your phone calendar. The receipts can go in one envelope until each return is done.",
+      "prompt": ""
+    },
+    {
+      "type": "cta",
+      "kicker": "Keep this one",
+      "title": "Save this for after the holidays",
+      "body": "Save this post so the prompts are ready when the gift slips come out. For more simple tricks, grab my free guide, 10 AI Shortcuts, from the link in bio.",
+      "prompt": ""
+    }
+  ]
+}
