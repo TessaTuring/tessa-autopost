@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-25",
+  "topic": "AI tools worth trying if you're one of the small business owners over 50",
+  "pillar": "AI tool picks for one kind of person",
+  "cover_mood": "graphic",
+  "caption": "Running a small business means a lot of admin on top of the actual work 💼\n\nThese 5 tools each help with one everyday job: emails, flyers, typos, call notes and finding answers in your own paperwork.\nThe last slide has a prompt for replying to a tricky customer message. The AI asks you a few questions first, so the reply fits what really happened.\nBefore you sign up for anything, check each tool's current pricing and privacy settings.\n\nSave this post so it's ready for your next busy week 📌\nMy free guide, 10 AI Shortcuts, is waiting for you at the link in bio.\nIf you'd like to practice step by step, the AI Made Simple 7-day guided workbook is linked in bio too.\n\n#smallbusinessowner #aiforbeginners #smallbusinesstips #over50 #plainenglishai",
+  "images": [
+    "drafts/2026-12-25/01.jpg",
+    "drafts/2026-12-25/02.jpg",
+    "drafts/2026-12-25/03.jpg",
+    "drafts/2026-12-25/04.jpg",
+    "drafts/2026-12-25/05.jpg",
+    "drafts/2026-12-25/06.jpg",
+    "drafts/2026-12-25/07.jpg",
+    "drafts/2026-12-25/08.jpg"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "5 AI tools for small business owners over 50",
+      "subtitle": "Handy picks for the daily admin",
+      "kicker": "AI tools for small business owners over 50"
+    },
+    {
+      "type": "text",
+      "kicker": "Microsoft Copilot",
+      "title": "Draft emails right inside Outlook and Word",
+      "body": "In Outlook, ask Copilot to draft a polite note to a supplier about a late delivery. Read it over, then change any words so it sounds like you.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "Canva",
+      "title": "Make flyers and social posts that look polished",
+      "body": "Pick a ready-made design for a holiday sale flyer or a post about new opening hours, then swap in your own words, photos and shop details.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "Grammarly",
+      "title": "Catch typos and check your tone as you write",
+      "body": "It checks spelling, grammar and tone while you type a customer email or a website update, so a quick message still reads clearly and kindly.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "Fathom",
+      "title": "Get a written summary of every video call",
+      "body": "Let it join a video call with a client or your accountant. Afterwards you have a summary of what was agreed, so you can focus on the conversation.",
+      "prompt": ""
+    },
+    {
+      "type": "text",
+      "kicker": "NotebookLM",
+      "title": "Ask questions about your own business documents",
+      "body": "Upload a supplier agreement or your shop policies and ask where it covers late payments or returns. Black out account numbers first, and confirm in the original.",
+      "prompt": ""
+    },
+    {
+      "type": "prompt",
+      "kicker": "Try this today",
+      "title": "Answer a tricky customer message calmly",
+      "body": "Paste this into ChatGPT, Claude or Gemini. Leave out card numbers, addresses and other private details from the customer message.",
+      "prompt": "I run a small [type of business]. A customer wrote: [paste message]. Ask me up to 3 questions first about what happened and what I can offer. Then draft a short, warm reply and list anything I should check before sending."
+    },
+    {
+      "type": "cta",
+      "kicker": "Keep this handy",
+      "title": "Save this for your next busy week",
+      "body": "Tap save so these picks are here when you need them. Grab my free guide, 10 AI Shortcuts, with the link in bio.",
+      "prompt": ""
+    }
+  ]
+}
