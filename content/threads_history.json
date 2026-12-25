@@ -508,5 +508,20 @@
     "date": "2026-12-24",
     "topic": "Evening question: on a quiet Christmas Eve, paying most household bills by check in the mail or by online or automatic payments",
     "source": "claude-pm"
+  },
+  {
+    "date": "2026-12-25",
+    "topic": "Christmas Day new gadget: use voice mode so AI talks you through one setup task, asking what's on your screen first and giving one step at a time until you say done (Day 6 workbook)",
+    "source": "claude"
+  },
+  {
+    "date": "2026-12-25",
+    "topic": "Christmas morning hobby gift: photograph the kit's contents, have AI name each item, ask two questions about your experience, then give one 15-minute first project using only what's in the box",
+    "source": "claude-am"
+  },
+  {
+    "date": "2026-12-25",
+    "topic": "Evening question: on Christmas Day, the one new thing readers would most like to learn on their phone or computer in the year ahead",
+    "source": "claude-pm"
   }
 ]
