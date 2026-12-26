@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-26",
+  "topic": "Turn a family story into a short written keepsake: have AI interview you one question at a time, answer out loud with the microphone, get a 300-word story in your voice, then flag names and dates to check with relatives",
+  "pillar": "Home, family and everyday life (meals, trips, gifts, grandkids, celebrations)",
+  "cover_mood": "sofa",
+  "caption": "That story that comes out every holiday? Write it down this week 📖\n\nAsk ChatGPT, Claude or Gemini to interview you one question at a time.\nTap the microphone and answer out loud, the way you would tell it at the table.\nThen have it write a short story in your voice, using only what you said, and list the names and dates to check with family.\nKeep addresses and full birth dates out of the chat.\n\nSave this for the next time the family gets talking 💛\nThe free guide 10 AI Shortcuts is waiting for you via the link in bio.\n\n#familystories #grandparents #aiforbeginners #chatgpttips #familymemories",
+  "images": [
+    "drafts/2026-12-26/01.jpg",
+    "drafts/2026-12-26/02.jpg",
+    "drafts/2026-12-26/03.jpg",
+    "drafts/2026-12-26/04.jpg",
+    "drafts/2026-12-26/05.jpg",
+    "drafts/2026-12-26/06.jpg",
+    "drafts/2026-12-26/07.jpg",
+    "drafts/2026-12-26/08.jpg"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Turn one family story into a keepsake",
+      "subtitle": "You talk, AI writes it up"
+    },
+    {
+      "type": "text",
+      "kicker": "The idea",
+      "title": "Save the stories that come up this week",
+      "body": "Holiday week is when the old family stories get told. AI can interview you one question at a time and turn your spoken answers into a short story the grandkids can keep.",
+      "prompt": ""
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 1: Let it interview you",
+      "title": "Ask the AI to ask the questions",
+      "body": "Paste this into ChatGPT, Claude or Gemini. Keep addresses, full birth dates and ID numbers out of the chat.",
+      "prompt": "I want to write down a family story about [topic, e.g. how Grandpa bought his first car]. Interview me first. Ask one question at a time and wait for my answer. Ask about names, places, rough dates and small details. Stop after 8 questions."
+    },
+    {
+      "type": "text",
+      "kicker": "Step 2: Answer out loud",
+      "title": "Tap the microphone and just talk",
+      "body": "Tap the microphone icon next to the typing box and answer as if you were telling it at the kitchen table. Pauses and rambling are fine. The AI will tidy it up.",
+      "prompt": ""
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 3: Write it up",
+      "title": "Turn your answers into a short story",
+      "body": "The words using only what I told you keep the AI from adding made-up details.",
+      "prompt": "Now write this as a short family story of about 300 words, in my voice, using only what I told you. Keep it warm and simple so a [age]-year-old grandchild could follow it. Give it a title."
+    },
+    {
+      "type": "prompt",
+      "kicker": "Step 4: Check it",
+      "title": "Ask what to double-check",
+      "body": "Read the list against your own memory, then ask a sibling or cousin about anything you are unsure of.",
+      "prompt": "List every name, date and place in this story. Mark anything you added, guessed or were unsure about. Then suggest 3 questions I could ask a relative to fill in the gaps."
+    },
+    {
+      "type": "text",
+      "kicker": "Share it",
+      "title": "Send it where the family will see it",
+      "body": "Copy the story into a card, an email or the family group chat. Ask relatives to reply with their own memories of the same day, then add them in.",
+      "prompt": ""
+    },
+    {
+      "type": "cta",
+      "kicker": "Keep this one",
+      "title": "Save this for the next story night",
+      "body": "Save this post so the prompts are ready when the stories start. For more easy tricks, grab the free guide 10 AI Shortcuts from the link in bio.",
+      "prompt": ""
+    }
+  ]
+}
