@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-26",
+  "slot": "am",
+  "topic": "Photograph a handwritten list of family birthdays, have AI put them in a table marking anything unreadable, then make an .ics calendar file with yearly repeating birthdays and reminders for the new year",
+  "text": "New calendar for the new year? Snap a photo of your handwritten list of family birthdays, tap the plus button in ChatGPT and paste this:\n\nList every name and birthday in this photo in a table, marking any you can't read. Then make an .ics calendar file with each one repeating yearly and a reminder [3] days before.\n\nCheck the table, then open the file to add them all to your calendar.\n\nWhose birthday is first in your family next year?",
+  "source": "claude"
+}

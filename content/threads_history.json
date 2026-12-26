@@ -523,5 +523,20 @@
     "date": "2026-12-25",
     "topic": "Evening question: on Christmas Day, the one new thing readers would most like to learn on their phone or computer in the year ahead",
     "source": "claude-pm"
+  },
+  {
+    "date": "2026-12-26",
+    "topic": "Packing away holiday decorations: photograph each box as you fill it, have AI make a box list with lid labels, contents and anything broken, then keep it in your Notes app for next year",
+    "source": "claude"
+  },
+  {
+    "date": "2026-12-26",
+    "topic": "Photograph a handwritten list of family birthdays, have AI put them in a table marking anything unreadable, then make an .ics calendar file with yearly repeating birthdays and reminders for the new year",
+    "source": "claude-am"
+  },
+  {
+    "date": "2026-12-26",
+    "topic": "Evening question: the day after Christmas, do you print your favorite holiday photos for a frame or album, or keep them on your phone to scroll through",
+    "source": "claude-pm"
   }
 ]
